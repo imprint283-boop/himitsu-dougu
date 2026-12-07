@@ -1,0 +1,8 @@
+[
+  {"speaker": "A", "language": "ja", "text": "駅はどこにありますか？"},
+  {"speaker": "B", "language": "en", "text": "Go straight and turn left at the bank."},
+  {"speaker": "A", "language": "ja", "text": "ここから歩いて何分ですか？"},
+  {"speaker": "B", "language": "en", "text": "It takes about ten minutes."},
+  {"speaker": "A", "language": "ja", "text": "ありがとうございます。"},
+  {"speaker": "B", "language": "en", "text": "You're very welcome."}
+]

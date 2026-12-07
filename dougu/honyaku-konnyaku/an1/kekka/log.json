@@ -1,0 +1,166 @@
+{
+  "started_at": "2026-12-07T22:17:04+09:00",
+  "status": "complete",
+  "whisper": "small",
+  "compute_type": "int8",
+  "device": "cpu",
+  "cpu_threads_per_model": 2,
+  "sample_rate_hz": 16000,
+  "frame_ms": 20,
+  "endpoint_silence_seconds": 0.6,
+  "audible_threshold_pcm16": 164,
+  "windows_voices": {
+    "ja": "Microsoft Haruka Desktop",
+    "en": "Microsoft Zira Desktop"
+  },
+  "available_physical_memory_mib_at_start": 867,
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "A",
+      "language": "ja",
+      "text": "駅はどこにありますか？",
+      "target_language": "en",
+      "recognized": "駅はどこにありますか",
+      "translated": "Where is the station?",
+      "latency_seconds": 6.716,
+      "endpoint_seconds": 0.603,
+      "transcription_seconds": 4.046,
+      "translation_seconds": 2.038,
+      "synthesis_to_first_audio_seconds": 0.029,
+      "whisper_load_seconds": 1.887,
+      "nllb_load_seconds": 1.716,
+      "wav_input_samples": [
+        0,
+        25236
+      ],
+      "wav_translation_samples": [
+        29236,
+        59636
+      ]
+    },
+    {
+      "turn": 2,
+      "speaker": "B",
+      "language": "en",
+      "text": "Go straight and turn left at the bank.",
+      "target_language": "ja",
+      "recognized": "Go straight and turn left at the bank.",
+      "translated": "横になって,銀行で左に曲がる.",
+      "latency_seconds": 6.963,
+      "endpoint_seconds": 0.605,
+      "transcription_seconds": 4.135,
+      "translation_seconds": 2.188,
+      "synthesis_to_first_audio_seconds": 0.034,
+      "whisper_load_seconds": 1.801,
+      "nllb_load_seconds": 1.674,
+      "wav_input_samples": [
+        63636,
+        97145
+      ],
+      "wav_translation_samples": [
+        101145,
+        158025
+      ]
+    },
+    {
+      "turn": 3,
+      "speaker": "A",
+      "language": "ja",
+      "text": "ここから歩いて何分ですか？",
+      "target_language": "en",
+      "recognized": "ここから歩いて何分ですか",
+      "translated": "How long is it to walk from here?",
+      "latency_seconds": 7.206,
+      "endpoint_seconds": 0.61,
+      "transcription_seconds": 4.184,
+      "translation_seconds": 2.382,
+      "synthesis_to_first_audio_seconds": 0.03,
+      "whisper_load_seconds": 1.937,
+      "nllb_load_seconds": 1.89,
+      "wav_input_samples": [
+        162025,
+        193541
+      ],
+      "wav_translation_samples": [
+        197541,
+        237941
+      ]
+    },
+    {
+      "turn": 4,
+      "speaker": "B",
+      "language": "en",
+      "text": "It takes about ten minutes.",
+      "target_language": "ja",
+      "recognized": "It takes about 10 minutes.",
+      "translated": "10分ほどかかる",
+      "latency_seconds": 6.879,
+      "endpoint_seconds": 0.61,
+      "transcription_seconds": 3.897,
+      "translation_seconds": 2.331,
+      "synthesis_to_first_audio_seconds": 0.041,
+      "whisper_load_seconds": 1.776,
+      "nllb_load_seconds": 2.023,
+      "wav_input_samples": [
+        241941,
+        268662
+      ],
+      "wav_translation_samples": [
+        272662,
+        304182
+      ]
+    },
+    {
+      "turn": 5,
+      "speaker": "A",
+      "language": "ja",
+      "text": "ありがとうございます。",
+      "target_language": "en",
+      "recognized": "ありがとうございます",
+      "translated": "Thank you very much.",
+      "latency_seconds": 6.789,
+      "endpoint_seconds": 0.62,
+      "transcription_seconds": 4.02,
+      "translation_seconds": 2.129,
+      "synthesis_to_first_audio_seconds": 0.021,
+      "whisper_load_seconds": 1.823,
+      "nllb_load_seconds": 1.766,
+      "wav_input_samples": [
+        308182,
+        333145
+      ],
+      "wav_translation_samples": [
+        337145,
+        369625
+      ]
+    },
+    {
+      "turn": 6,
+      "speaker": "B",
+      "language": "en",
+      "text": "You're very welcome.",
+      "target_language": "ja",
+      "recognized": "You're very welcome.",
+      "translated": "お待たせしました",
+      "latency_seconds": 8.619,
+      "endpoint_seconds": 0.601,
+      "transcription_seconds": 5.645,
+      "translation_seconds": 2.345,
+      "synthesis_to_first_audio_seconds": 0.028,
+      "whisper_load_seconds": 2.715,
+      "nllb_load_seconds": 1.971,
+      "wav_input_samples": [
+        373625,
+        394087
+      ],
+      "wav_translation_samples": [
+        398087,
+        428167
+      ]
+    }
+  ],
+  "finished_at": "2026-12-07T22:17:58+09:00",
+  "minimum_sampled_available_physical_memory_mib": 394,
+  "memory_samples": 210
+}
