@@ -139,5 +139,3 @@
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E8%B5%B7%E3%81%8D%E3%82%8B%E4%BA%8B%E3%82%92%E3%80%81%E8%A8%88%E7%AE%97%E3%81%A7%E4%BA%88%E6%83%B3%E3%81%99%E3%82%8B%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E8%B5%B7%E3%81%8D%E3%82%8B%E4%BA%8B%E3%82%92%E3%80%81%E8%A8%88%E7%AE%97%E3%81%A7%E4%BA%88%E6%83%B3%E3%81%99%E3%82%8B%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E8%B5%B7%E3%81%8D%E3%82%8B%E4%BA%8B%E3%82%92%E3%80%81%E8%A8%88%E7%AE%97%E3%81%A7%E4%BA%88%E6%83%B3%E3%81%99%E3%82%8B&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E8%B5%B7%E3%81%8D%E3%82%8B%E4%BA%8B%E3%82%92%E3%80%81%E8%A8%88%E7%AE%97%E3%81%A7%E4%BA%88%E6%83%B3%E3%81%99%E3%82%8B%E3%80%8F%0A%0A>)
 - [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/mirai-wo-yosoku/>)
-
-GitHub の作業場は、いまは非公開です。

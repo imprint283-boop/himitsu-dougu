@@ -69,5 +69,3 @@
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E8%B5%B7%E3%81%8D%E3%81%9F%E4%BA%8B%E3%82%92%E3%80%81%E9%80%86%E5%90%91%E3%81%8D%E3%81%AB%E3%81%9F%E3%81%A9%E3%82%8B%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E8%B5%B7%E3%81%8D%E3%81%9F%E4%BA%8B%E3%82%92%E3%80%81%E9%80%86%E5%90%91%E3%81%8D%E3%81%AB%E3%81%9F%E3%81%A9%E3%82%8B%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E8%B5%B7%E3%81%8D%E3%81%9F%E4%BA%8B%E3%82%92%E3%80%81%E9%80%86%E5%90%91%E3%81%8D%E3%81%AB%E3%81%9F%E3%81%A9%E3%82%8B&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E8%B5%B7%E3%81%8D%E3%81%9F%E4%BA%8B%E3%82%92%E3%80%81%E9%80%86%E5%90%91%E3%81%8D%E3%81%AB%E3%81%9F%E3%81%A9%E3%82%8B%E3%80%8F%0A%0A>)
 - [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/butsuri-no-jotai-wo-modosu/>)
-
-GitHub の作業場は、いまは非公開です。

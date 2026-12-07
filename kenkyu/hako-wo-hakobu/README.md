@@ -94,5 +94,3 @@
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%80%89%E5%BA%AB%E3%81%AE%E7%AE%B1%E3%82%92%E3%80%81%E6%89%8B%E5%85%83%E3%81%BE%E3%81%A7%E9%81%8B%E3%81%B6%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%80%89%E5%BA%AB%E3%81%AE%E7%AE%B1%E3%82%92%E3%80%81%E6%89%8B%E5%85%83%E3%81%BE%E3%81%A7%E9%81%8B%E3%81%B6%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E5%80%89%E5%BA%AB%E3%81%AE%E7%AE%B1%E3%82%92%E3%80%81%E6%89%8B%E5%85%83%E3%81%BE%E3%81%A7%E9%81%8B%E3%81%B6&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%80%89%E5%BA%AB%E3%81%AE%E7%AE%B1%E3%82%92%E3%80%81%E6%89%8B%E5%85%83%E3%81%BE%E3%81%A7%E9%81%8B%E3%81%B6%E3%80%8F%0A%0A>)
 - [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/hako-wo-hakobu/>)
-
-GitHub の作業場は、いまは非公開です。

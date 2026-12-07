@@ -78,5 +78,3 @@
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%86%99%E7%9C%9F%E3%81%AE%E6%96%87%E5%AD%97%E3%82%92%E8%AA%AD%E3%82%80%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%86%99%E7%9C%9F%E3%81%AE%E6%96%87%E5%AD%97%E3%82%92%E8%AA%AD%E3%82%80%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E5%86%99%E7%9C%9F%E3%81%AE%E6%96%87%E5%AD%97%E3%82%92%E8%AA%AD%E3%82%80&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%86%99%E7%9C%9F%E3%81%AE%E6%96%87%E5%AD%97%E3%82%92%E8%AA%AD%E3%82%80%E3%80%8F%0A%0A>)
 - [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/shashin-no-moji/>)
-
-GitHub の作業場は、いまは非公開です。

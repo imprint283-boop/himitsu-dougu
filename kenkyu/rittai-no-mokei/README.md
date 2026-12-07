@@ -93,5 +93,3 @@
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E7%AB%8B%E4%BD%93%E3%81%AE%E6%A8%A1%E5%9E%8B%E3%82%92%E4%BD%9C%E3%82%8B%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E7%AB%8B%E4%BD%93%E3%81%AE%E6%A8%A1%E5%9E%8B%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E7%AB%8B%E4%BD%93%E3%81%AE%E6%A8%A1%E5%9E%8B%E3%82%92%E4%BD%9C%E3%82%8B&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E7%AB%8B%E4%BD%93%E3%81%AE%E6%A8%A1%E5%9E%8B%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%8F%0A%0A>)
 - [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/rittai-no-mokei/>)
-
-GitHub の作業場は、いまは非公開です。
