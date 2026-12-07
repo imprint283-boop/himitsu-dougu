@@ -1,0 +1,36 @@
+name: 新しい問い
+description: 道具について、何を確かめたいかを書きます。
+title: '道具の名前：問い'
+body:
+  - type: markdown
+    attributes:
+      value: 書きこむ前に、[守ること](https://github.com/imprint283-boop/himitsu-dougu/blob/main/MAMORU.md)を読んでください。
+  - type: input
+    id: dougu
+    attributes:
+      label: どの道具か
+      placeholder: 道具の名前
+  - type: textarea
+    id: toi
+    attributes:
+      label: 何を確かめたいか
+      description: 試して知りたいことを書いてください。
+  - type: textarea
+    id: jouken
+    attributes:
+      label: ここまで出来たら「出来た」と言える条件
+      description: 何が起きれば出来たと分かるかを書いてください。
+    validations:
+      required: true
+  - type: input
+    id: muki
+    attributes:
+      label: 向いている人
+      placeholder: だれでも、プログラムを書ける人、など
+  - type: checkboxes
+    id: mamoru
+    attributes:
+      label: 守ることを読んだ
+      options:
+        - label: 守ることを読みました。
+          required: true
