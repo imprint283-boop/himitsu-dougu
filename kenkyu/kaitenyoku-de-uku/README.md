@@ -1,18 +1,86 @@
-図鑑の頁：研究『回る羽で、空に浮く』
+[図鑑の研究「回る羽で、空に浮く」を読む](<https://himitsu-dougu-zukan.pages.dev/#r-kaitenyoku-de-uku>)
 
 # 回る羽で、空に浮く
 
-羽を回して空気を下へ送り、その力で機体を持ち上げる
+## この研究に関わる問い
 
-調べた日　2026年12月7日
+### [地上に届く風や音を比べられるか](<#toi-kaitenyoku-de-uku-ground-wind-and-noise>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　公開の実験資料から機体の条件と測定距離がそろう2件を探し、風と音で比べられない項目に理由を書いてみてください。
+- **コードや装置を動かして試す**　既存資料の機体条件・距離・風速・音の値を表計算に並べ、同じ測り方で比較できる行だけを抽出してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/44>)
+
+### [羽を小さくすると動力はどれだけ増えるか](<#toi-kaitenyoku-de-uku-ideal-power-by-area>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　回転翼の理想動力の式を読み、機体質量・空気密度・羽が掃く面積の単位を確認してみてください。
+- **コードや装置を動かして試す**　表計算で質量と空気密度を固定し、羽が掃く面積を3条件以上変えて理想動力と使った仮定を出してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/39>)
+
+### [直径20 cmの羽で、体を支える力を出し続けられる？](<#toi-kaitenyoku-de-uku-small-rotor-sustained-lift>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　回転翼の試験報告から、羽の直径・力・持続時間・軸へ渡した動力の4欄を埋めてみてください。
+- **コードや装置を動かして試す**　公開の羽の試験データを表計算に入れ、直径20 cmで300 Nを60秒出す目標を25 kWと照らし、発熱の記録がどこで不足するか示してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/76>)
+
+- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%9B%9E%E3%82%8B%E7%BE%BD%E3%81%A7%E3%80%81%E7%A9%BA%E3%81%AB%E6%B5%AE%E3%81%8F%22>)
+- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%9B%9E%E3%82%8B%E7%BE%BD%E3%81%A7%E3%80%81%E7%A9%BA%E3%81%AB%E6%B5%AE%E3%81%8F%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%9B%9E%E3%82%8B%E7%BE%BD%E3%81%A7%E3%80%81%E7%A9%BA%E3%81%AB%E6%B5%AE%E3%81%8F%E3%80%8F%0A%0A>)
+- [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/kaitenyoku-de-uku/>)
 
 ## 何を解く研究か
 
+羽を回して空気を下へ送り、その力で機体を持ち上げる
+
 どうすれば、走り出さずに空へ浮けるでしょうか。回転翼（回りながら空気を動かす羽）が空気を下へ送り、その力で機体を上に支えます。浮く条件は、羽が掃く面積（回る羽が通る範囲の面積）と、空気の密度（同じ体積に含まれる空気の質量）で変わります。同じ重さの機体でも、面積や密度によって、浮くのに要る仕事（空気を動かすために使うエネルギー）が変わります。
+
+調べた日　2026年12月7日
 
 ## 今どこまで来た？
 
 人の力で浮いた機体と、火星で飛んだ軽い機体があります。人力で浮いた Atlas の最大寸法は46.4 mでした。火星で初飛行した Ingenuity の質量は約1.8 kgです。初飛行では約3 mまで上がりました。
+
+## 問いの測り方と条件
+
+<a name="toi-kaitenyoku-de-uku-ground-wind-and-noise"></a>
+
+### 地上に届く風や音を比べられるか
+
+乗り心地が良くても、地上に届く風や音を調べなければ、周りに人がいる場所で使えるかは分かりません。
+
+- 越えたと言える線　機体の条件と、観測したときの距離がそろった既存資料を2件集めます。比べられるデータと、比べられない理由を表にまとめます。
+- 向いている人　資料を調べる人
+
+- [タケコプターの研究室](<../../dougu/takecopter/README.md#toi-kaitenyoku-de-uku-ground-wind-and-noise>)
+
+<a name="toi-kaitenyoku-de-uku-ideal-power-by-area"></a>
+
+### 羽を小さくすると動力はどれだけ増えるか
+
+小さく見える絵だけでは、必要な電池の重さを見積もれません。
+
+- 越えたと言える線　質量と空気密度をそろえ、面積を変えた3条件以上で理想動力を示します。計算に使った仮定を示し、別の人が同じ式で値を出せるようにします。
+- 向いている人　表計算ができる人
+
+- [タケコプターの研究室](<../../dougu/takecopter/README.md#toi-kaitenyoku-de-uku-ideal-power-by-area>)
+
+<a name="toi-kaitenyoku-de-uku-small-rotor-sustained-lift"></a>
+
+### 直径20 cmの羽で、体を支える力を出し続けられる？
+
+羽の形と風の通り道を変え、理想の計算にどこまで近づけるかを詰めます。
+
+- 越えたと言える線　人を乗せず、固定した装置で上向きに300 Nを60秒出します。図鑑の試作目標は、羽に渡す動力を25 kW以下にすることです。先に囲いの中で、羽の強さと発熱も確かめます。
+- 向いている人　空気の流れ、羽やモーターを設計する人
+
+- [タケコプターの研究室](<../../dougu/takecopter/README.md#toi-kaitenyoku-de-uku-small-rotor-sustained-lift>)
 
 ## いちばん進んだ仕組み
 
@@ -51,6 +119,15 @@
 - [回転翼の試験](<https://www.nasa.gov/solar-system/planets/mars/nasa-pushes-next-gen-mars-helicopter-rotor-blades-past-mach-1/>)
 - [SkyFall の計画](<https://science.nasa.gov/mission/skyfall/>)
 
+### 電気で飛ぶ一人乗りの機体（Jetson ONE）
+
+2025年 · ジェットソン
+
+メーカーは2025年に初回納入と低い高さでの飛行を報告しました。仕様は機体幅1.60 m、電池込み115 kgです。飛行時間は約20分と案内しています。電気で回転翼を回して機体を浮かせる例です。人は羽や電池を載せた機体の座席に乗ります。
+
+- [納入と初飛行の発表](<https://jetson.com/news/jetson-palmer-luckey>)
+- [メーカーの寸法・質量・飛行時間](<https://jetson.com/jetson-one>)
+
 ## データと物差し
 
 ### 使えるデータ
@@ -64,41 +141,8 @@
 
 ## まだ解けていない壁
 
-- 頭に着けられる大きさの羽で、人の重さを支えられるかは、まだ分かりません。
+- タケコプターのような頭にのる羽では、同じ重さを支えるために空気をより速く下へ送り、大きな動力が要ります。その大きさの羽で人が浮いた例は、まだ確認できていません。
 
 ## この研究が効く道具と機能
 
-- [タケコプター](<../../dougu/takecopter/README.md>)／走り出さずに、まっすぐ上がれる　回転翼で機体を持ち上げます。走り出す前に空へ浮けるのは、どんな条件がそろったときかを調べます。
-- [タケコプター](<../../dougu/takecopter/README.md>)／小さな物を頭につけて飛べる　大きな人力機が飛んだ記録を手がかりにします。その例と比べ、狭い面積の羽で人を支えるには何が足りないかを調べます。
-
-## この研究に関わる問い
-
-### [羽を小さくすると動力はどれだけ増えるか](<../../dougu/takecopter/README.md#toi-2>)
-
-タケコプター
-
-- 出来たと言える条件　質量と空気密度をそろえ、面積を変えた3条件以上で理想動力を示します。計算に使った仮定を示し、別の人が同じ式で値を出せるようにします。
-- 向いている人　表計算ができる人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/39>)
-
-### [首に集中しないで体を支えられるか](<../../dougu/takecopter/README.md#toi-6>)
-
-タケコプター
-
-- 出来たと言える条件　人体を使った試験は行いません。座席で支える図と頭で支える図に、荷重経路（体にかかる力が伝わる道筋）を示します。静止しているとき、曲がるとき、着地するときを分けます。測っていない力も明記します。
-- 向いている人　構造や人間工学を調べる人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/43>)
-
-### [地上に届く風や音を比べられるか](<../../dougu/takecopter/README.md#toi-7>)
-
-タケコプター
-
-- 出来たと言える条件　機体の条件と、観測したときの距離がそろった既存資料を2件集めます。比べられるデータと、比べられない理由を表にまとめます。
-- 向いている人　資料を調べる人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/44>)
-
-## GitHub で案と試した記録を見る
-
-- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%9B%9E%E3%82%8B%E7%BE%BD%E3%81%A7%E3%80%81%E7%A9%BA%E3%81%AB%E6%B5%AE%E3%81%8F%22>)
-- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%9B%9E%E3%82%8B%E7%BE%BD%E3%81%A7%E3%80%81%E7%A9%BA%E3%81%AB%E6%B5%AE%E3%81%8F%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E5%9B%9E%E3%82%8B%E7%BE%BD%E3%81%A7%E3%80%81%E7%A9%BA%E3%81%AB%E6%B5%AE%E3%81%8F&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%9B%9E%E3%82%8B%E7%BE%BD%E3%81%A7%E3%80%81%E7%A9%BA%E3%81%AB%E6%B5%AE%E3%81%8F%E3%80%8F%0A%0A>)
-- [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/kaitenyoku-de-uku/>)
+- [タケコプター](<../../dougu/takecopter/README.md>)／体を持ち上げる力を出す　頭にのる羽で人を浮かすとき、風の速さと羽を回す動力を見積もります。電池も一緒に浮かすと、必要な動力はさらに増えます。

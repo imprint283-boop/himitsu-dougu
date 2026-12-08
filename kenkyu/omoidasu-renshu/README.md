@@ -1,18 +1,128 @@
-図鑑の頁：研究『思い出す練習をする』
+[図鑑の研究「思い出す練習をする」を読む](<https://himitsu-dougu-zukan.pages.dev/#r-omoidasu-renshu>)
 
 # 思い出す練習をする
 
-答えをかくして、自分で思い出す練習をする
+## この研究に関わる問い
 
-調べた日　2026年12月7日
+### [一週間後にも思い出せる？](<#toi-fukushu-no-hi-retention-after-week>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　二つの練習の手順書を読み、練習前の難しさと7日後の点差を別々に記録できる欄を作ってみてください。
+- **コードや装置を動かして試す**　練習時間と札の割り当てをそろえて二つの条件を試し、練習前の難しさと7日後の点差を並べてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/11>)
+
+### [二つの探偵作戦で、次の日の記憶は変わる？](<#toi-omoidasu-renshu-next-day-detectives>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　二つの遊びの手順を読み、宝物の組と役を替えても遊ぶ時間が同じか表にしてみてください。
+- **コードや装置を動かして試す**　紙の札で同じ時間だけ二つの遊びを行い、組と役を交代した場合も翌日の正答数を記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/8>)
+
+### [練習した選び方を別の場面で使える？](<#toi-omoidasu-renshu-transfer-choice>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　練習に出た手がかりが別の場面でも使えるか、練習に無い場面を一つ考えてみてください。
+- **コードや装置を動かして試す**　初めて見る場面を三つ出し、行動の答えと、手がかりに結びつけた理由を別々に記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/24>)
+
+### [答えが一つに決まる問いを作れる？](<#toi-omoidasu-renshu-unambiguous-cards>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　答えが二通りに読めそうな札を一枚選び、二人の採点がそろいそうな書き方を提案してみてください。
+- **コードや装置を動かして試す**　20枚の札を二人に別々に採点してもらい、判定が割れた札と修正文を表にしてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/10>)
+
+### [違う場面にも使える？](<#toi-omoidasu-renshu-unseen-problems>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　札に載っていない応用問題を一つ選び、答えが合うことと理由を説明できることを別に採点する基準を書いてみてください。
+- **コードや装置を動かして試す**　練習に入れていない問題を5問以上出し、理由を説明できた数と答えだけが合った数を記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/12>)
+
+- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E6%80%9D%E3%81%84%E5%87%BA%E3%81%99%E7%B7%B4%E7%BF%92%E3%82%92%E3%81%99%E3%82%8B%22>)
+- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E6%80%9D%E3%81%84%E5%87%BA%E3%81%99%E7%B7%B4%E7%BF%92%E3%82%92%E3%81%99%E3%82%8B%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E6%80%9D%E3%81%84%E5%87%BA%E3%81%99%E7%B7%B4%E7%BF%92%E3%82%92%E3%81%99%E3%82%8B%E3%80%8F%0A%0A>)
+- [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/omoidasu-renshu/>)
 
 ## 何を解く研究か
 
+答えをかくして、自分で思い出す練習をする
+
 答えを見ないで、覚えたことを自分で思い出す練習です。文を読んだら、いったん閉じて答えます。同じ聞き方で答えられるかと、聞き方が変わっても使えるかを分けて調べます。
+
+調べた日　2026年12月7日
 
 ## 今どこまで来た？
 
 読み返す練習と、読んだ内容を思い出す練習には、後日の試験で差が出ました。文章を一度読んで繰り返し思い出した群（同じ練習をした人たち）は、1週間後に内容の61%を再生しました。4回読み返した群が再生できたのは、内容の40%でした。
+
+## 問いの測り方と条件
+
+<a name="toi-fukushu-no-hi-retention-after-week"></a>
+
+### 一週間後にも思い出せる？
+
+練習の直後に答えられたかと、時間を置いても答えられたかを分けて調べます。
+
+- 越えたと言える線　二つの条件で、練習時間と札の割り当てをそろえます。7日後の点差と、練習前の難しさの差を報告します。
+- 向いている人　技術者
+
+- [アンキパンの研究室](<../../dougu/anki-pan/README.md#toi-fukushu-no-hi-retention-after-week>)
+- 関連する研究　[次に復習する日を決める](<../../kenkyu/fukushu-no-hi/README.md>)
+
+<a name="toi-omoidasu-renshu-next-day-detectives"></a>
+
+### 二つの探偵作戦で、次の日の記憶は変わる？
+
+紙だけで、答えを思い出す練習ができるかを体験します。
+
+- 越えたと言える線　二組とも同じ時間で遊びます。翌日、二組それぞれの正答数を記録します。宝物の組を替え、役を交代した記録も残します。
+- 向いている人　だれでも
+
+- [アンキパンの研究室](<../../dougu/anki-pan/README.md#toi-omoidasu-renshu-next-day-detectives>)
+- 関連する研究　[次に復習する日を決める](<../../kenkyu/fukushu-no-hi/README.md>)
+
+<a name="toi-omoidasu-renshu-transfer-choice"></a>
+
+### 練習した選び方を別の場面で使える？
+
+決まった印の答えを覚えることと、次にどう動くかを考えることを分けて調べます。
+
+- 越えたと言える線　見たことのない場面を3つ用意します。本人が、次に取る行動を、見た手がかりと結びつけて2つ以上説明できたら、出来たと言えます。
+- 向いている人　先生・対話を作る人
+
+- [人生やりなおし機の研究室](<../../dougu/jinsei-yarinaoshi-ki/README.md#toi-omoidasu-renshu-transfer-choice>)
+
+<a name="toi-omoidasu-renshu-unambiguous-cards"></a>
+
+### 答えが一つに決まる問いを作れる？
+
+札の問いが曖昧だと、間違えたのが忘れたせいか判断できません。
+
+- 越えたと言える線　20枚の札を、二人が別々に答え合わせします。判定が食い違った札と、書き直した文をすべて残します。
+- 向いている人　だれでも
+
+- [アンキパンの研究室](<../../dougu/anki-pan/README.md#toi-omoidasu-renshu-unambiguous-cards>)
+
+<a name="toi-omoidasu-renshu-unseen-problems"></a>
+
+### 違う場面にも使える？
+
+暗記したことを、別の仕事でも使えるかを調べます。
+
+- 越えたと言える線　練習に入れていない問題を5問以上出します。理由を説明できた数と、答えだけ合った数を別々に記録します。
+- 向いている人　先生・学習支援に関心のある人
+
+- [アンキパンの研究室](<../../dougu/anki-pan/README.md#toi-omoidasu-renshu-unseen-problems>)
 
 ## いちばん進んだ仕組み
 
@@ -23,6 +133,7 @@
 文章を読む回数と思い出す回数を変えて、どれだけ覚えていられるかを調べた研究があります。ワシントン大学セントルイスは2006年の研究の実験2で、この違いを調べました。採点では、覚えていた文章の内容をどれだけ答えられたかを見ました。科学の文章を一度読んで3回思い出した条件では、1週間後の点が61%でした。同じ文章を4回読んだ条件では40%でした。どちらが上かは、5分後の試験と逆になりました。
 
 - [論文の実験2と図2](<https://anishaessingh-8.github.io/letr-lab/psy771/readings/RoedigerKarpicke2006_testenhanced.pdf>)
+- [Roediger・Karpicke（2006年）、思い出す練習と読み直しの比較、実験2・図2](<https://anishaessingh-8.github.io/letr-lab/psy771/readings/RoedigerKarpicke2006_testenhanced.pdf#page=4>)
 
 ### 聞き方の変わった問題に応用
 
@@ -78,55 +189,5 @@
 
 ## この研究が効く道具と機能
 
-- [アンキパン](<../../dougu/anki-pan/README.md>)／覚えたいことを一問ずつにできる　覚えたいことをカードに分けて、答えを隠します。一つずつ、見ずに思い出せるかを確かめます。
-- [アンキパン](<../../dougu/anki-pan/README.md>)／少し先まで思い出せる　読んだ内容を、日を置いてからどれだけ思い出せるかを測ります。
-- [アンキパン](<../../dougu/anki-pan/README.md>)／覚えたことを別の問題に使える　聞き方を変えた問題を出し、覚えたことを使って答えられるかを確かめます。
+- [アンキパン](<../../dougu/anki-pan/README.md>)／テストで答えを思い出す　答えをかくしたカードで、テストまで覚えた内容を残す練習ができます。
 - [人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)／次の本番で別の行動ができる　人生やりなおし機のように選び直した行動を、次にも取れるかを調べます。前もって選んだ行動を、初めて見る別の場面で取れるかを確かめます。
-
-## この研究に関わる問い
-
-### [二つの探偵作戦で、次の日の記憶は変わる？](<../../dougu/anki-pan/README.md#toi-1>)
-
-アンキパン
-
-- 出来たと言える条件　二組とも同じ時間で遊びます。翌日、二組それぞれの正答数を記録します。宝物の組を替え、役を交代した記録も残します。
-- 向いている人　だれでも
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/8>)
-
-### [答えが一つに決まる問いを作れる？](<../../dougu/anki-pan/README.md#toi-3>)
-
-アンキパン
-
-- 出来たと言える条件　20枚の札を、二人が別々に答え合わせします。判定が食い違った札と、書き直した文をすべて残します。
-- 向いている人　だれでも
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/10>)
-
-### [一週間後にも思い出せる？](<../../dougu/anki-pan/README.md#toi-4>)
-
-アンキパン
-
-- 出来たと言える条件　二つの条件で、練習時間と札の割り当てをそろえます。7日後の点差と、練習前の難しさの差を報告します。
-- 向いている人　技術者
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/11>)
-
-### [違う場面にも使える？](<../../dougu/anki-pan/README.md#toi-5>)
-
-アンキパン
-
-- 出来たと言える条件　練習に入れていない問題を5問以上出します。理由を説明できた数と、答えだけ合った数を別々に記録します。
-- 向いている人　先生・学習支援に関心のある人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/12>)
-
-### [練習した選び方を別の場面で使える？](<../../dougu/jinsei-yarinaoshi-ki/README.md#toi-5>)
-
-人生やりなおし機
-
-- 出来たと言える条件　見たことのない場面を3つ用意します。本人が、次に取る行動を、見た手がかりと結びつけて2つ以上説明できたら、出来たと言えます。
-- 向いている人　先生・対話を作る人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/24>)
-
-## GitHub で案と試した記録を見る
-
-- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E6%80%9D%E3%81%84%E5%87%BA%E3%81%99%E7%B7%B4%E7%BF%92%E3%82%92%E3%81%99%E3%82%8B%22>)
-- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E6%80%9D%E3%81%84%E5%87%BA%E3%81%99%E7%B7%B4%E7%BF%92%E3%82%92%E3%81%99%E3%82%8B%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E6%80%9D%E3%81%84%E5%87%BA%E3%81%99%E7%B7%B4%E7%BF%92%E3%82%92%E3%81%99%E3%82%8B&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E6%80%9D%E3%81%84%E5%87%BA%E3%81%99%E7%B7%B4%E7%BF%92%E3%82%92%E3%81%99%E3%82%8B%E3%80%8F%0A%0A>)
-- [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/omoidasu-renshu/>)

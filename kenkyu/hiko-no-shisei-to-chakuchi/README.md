@@ -1,18 +1,107 @@
-図鑑の頁：研究『空中でかたむかず、安全に降りる』
+[図鑑の研究「空中で向きと位置を保つ」を読む](<https://himitsu-dougu-zukan.pages.dev/#r-hiko-no-shisei-to-chakuchi>)
 
-# 空中でかたむかず、安全に降りる
+# 空中で向きと位置を保つ
 
-かたむきと位置を測って、まっすぐに保ち、地面まで下ろす
+## この研究に関わる問い
 
-調べた日　2026年12月7日
+### [地面の目印が消えたらどう止めるか](<#toi-hiko-no-shisei-to-chakuchi-missing-ground-marks>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　地面の見本画像で位置合わせに使える模様を囲み、見当たらない画像でどんな誤りが起きそうか記してみてください。
+- **コードや装置を動かして試す**　仮想機体で目印の多い地面と少ない地面を各10件試し、検知時間と着地速度、検知できなかった件を残してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/42>)
+
+### [どこに重さを置くと傾きやすいか](<#toi-hiko-no-shisei-to-chakuchi-offset-weight>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　紙の模型の図で左右の重りの位置と支点を印にし、外へずらしたときにどちらに傾くか予想してみてください。
+- **コードや装置を動かして試す**　厚紙に重りを左右同じ位置に置いたときと片方を外へずらしたときを左右それぞれ3回比べ、傾いた方向を記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/38>)
+
+### [体の揺れをおさえ、同じ場所で向きを変えられる？](<#toi-hiko-no-shisei-to-chakuchi-recover-and-turn>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　姿勢制御の図に、10度傾ける始点、50 cmの範囲、90度向き直った後の10秒を描き込んでみてください。
+- **コードや装置を動かして試す**　羽の出す力に上限を設けた模型を計算で傾け、位置復帰から旋回後の保持までの軌跡を出してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/72>)
+
+### [重心がずれたとき、姿勢を保てるか](<#toi-hiko-no-shisei-to-chakuchi-shifted-centre>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　姿勢の時系列の図に最大傾きと復帰時刻の読み取り位置を印で示し、戻らなかったとする基準も書いてみてください。
+- **コードや装置を動かして試す**　仮想機体の重心を左右に3段階変え、各5回の最大傾きと復帰時間を戻らない回も含めて記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/40>)
+
+- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E7%A9%BA%E4%B8%AD%E3%81%A7%E3%81%8B%E3%81%9F%E3%82%80%E3%81%8B%E3%81%9A%E3%80%81%E5%AE%89%E5%85%A8%E3%81%AB%E9%99%8D%E3%82%8A%E3%82%8B%22>)
+- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E7%A9%BA%E4%B8%AD%E3%81%A7%E5%90%91%E3%81%8D%E3%81%A8%E4%BD%8D%E7%BD%AE%E3%82%92%E4%BF%9D%E3%81%A4%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E7%A9%BA%E4%B8%AD%E3%81%A7%E5%90%91%E3%81%8D%E3%81%A8%E4%BD%8D%E7%BD%AE%E3%82%92%E4%BF%9D%E3%81%A4%E3%80%8F%0A%0A>)
+- [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/hiko-no-shisei-to-chakuchi/>)
 
 ## 何を解く研究か
 
-飛んでいる間、傾いても姿勢を戻し、必要な場所に降りられるかを調べます。機体は空中で傾きや位置を測り、力の配り方を変えて姿勢や向きを直します。地面の目印が消えたり部品に異常が起きたりしたときは、どこにどう降りられるかも調べます。
+かたむきと位置を測って、向きと場所を元に戻す
+
+機体が傾いたり、風で流されたりしても、目指す向きと場所に戻れるようにします。傾きや位置を測り、羽に配る力を変えます。
+
+調べた日　2026年12月7日
 
 ## 今どこまで来た？
 
-飛び方を素早く調整できた例と、地面の目印を追えなくなった例があります。Swift は制御方針（どのように飛び方を直すかという指示）を100 Hz（一秒に百回）で更新しました。Ingenuity の最後の飛行では、離陸から約20秒後には地上の目印を十分に追えなかったと報告されています。
+小型機は、傾きや向きを何度も調べて飛び方を直せます。速く飛ぶ無人機 Swift では、飛び方を直す指示を1秒に100回出しました。
+
+## 問いの測り方と条件
+
+<a name="toi-hiko-no-shisei-to-chakuchi-missing-ground-marks"></a>
+
+### 地面の目印が消えたらどう止めるか
+
+位置の表示が出ていても、推定が外れていることがあります。
+
+- 越えたと言える線　仮想機体で、目印が多い地面と少ない地面を比べます。異常の検知（異常に気づくこと）までの時間と着地速度を、地面ごとに10件ずつ示します。検知できなかった例も残します。
+- 向いている人　画像処理や制御を調べる人
+
+- [タケコプターの研究室](<../../dougu/takecopter/README.md#toi-hiko-no-shisei-to-chakuchi-missing-ground-marks>)
+- 関連する研究　[飛ぶ力を失っても降りる](<../../kenkyu/kosho-kara-chakuchi/README.md>)
+
+<a name="toi-hiko-no-shisei-to-chakuchi-offset-weight"></a>
+
+### どこに重さを置くと傾きやすいか
+
+機体を押す推力が生まれる位置と、体や荷物の重さがかかる位置を、模型で見比べます。
+
+- 越えたと言える線　紙の左右で同じ位置に重さを置いた場合と、片方を外へずらした場合を比べます。左右それぞれで3回試し、目印と傾いた向きを表に残します。
+- 向いている人　だれでも。厚紙と消しゴムで試せます。
+
+- [タケコプターの研究室](<../../dougu/takecopter/README.md#toi-hiko-no-shisei-to-chakuchi-offset-weight>)
+
+<a name="toi-hiko-no-shisei-to-chakuchi-recover-and-turn"></a>
+
+### 体の揺れをおさえ、同じ場所で向きを変えられる？
+
+頭の装置と体の動きを見ながら、羽の力の向きと、体を回す力を別々に調節する仕組みを作ります。
+
+- 越えたと言える線　図鑑の試作目標です。頭の装置と30 kgの人形を計算で再現し、体を横に10度傾けて手を離した状態から始めます。体の位置を目印の50 cm以内に戻します。その範囲を保ったまま90度向き直り、その向きで10秒とどまります。計算には羽が出せる力の上限も入れます。
+- 向いている人　機体の動きと、飛び方を直すソフトを作る人
+
+- [タケコプターの研究室](<../../dougu/takecopter/README.md#toi-hiko-no-shisei-to-chakuchi-recover-and-turn>)
+
+<a name="toi-hiko-no-shisei-to-chakuchi-shifted-centre"></a>
+
+### 重心がずれたとき、姿勢を保てるか
+
+重心が設計値どおりのときにしか飛べない機体では、荷物を変えると使えません。
+
+- 越えたと言える線　仮想機体で、重心の左右の位置を3段階変えます。最も大きい傾きと、元の姿勢に戻るまでの復帰時間を、同じ条件で各5回記録します。元の姿勢に戻せない設定も書きます。
+- 向いている人　シミュレーターを使える人
+
+- [タケコプターの研究室](<../../dougu/takecopter/README.md#toi-hiko-no-shisei-to-chakuchi-shifted-centre>)
 
 ## いちばん進んだ仕組み
 
@@ -24,6 +113,14 @@
 
 - [論文と制御の図](<https://rpg.ifi.uzh.ch/docs/Nature23_Kaufmann.pdf#page=1>)
 - [計測データと解析コード](<https://zenodo.org/records/7955278>)
+
+### つり荷の揺れを機体から読む無人機
+
+2023年 · デ・アンジェリスとジュリエッティ（ボローニャ大学）
+
+2023年の論文では、屋外で荷物をつるした小型機を飛ばしました。毎秒100回計算し、荷物の揺れを見積もって角度計と比べました。
+
+- [論文の屋外実験・図17〜21](<https://www.mdpi.com/2504-446X/7/11/654>)
 
 ### DJI Neo 2
 
@@ -50,14 +147,14 @@
 
 - [試験の場所と目的](<https://www.nasa.gov/solar-system/planets/mars/nasa-tests-drones-in-death-valley-preps-for-martian-sands-and-skies/>)
 
-### Helix の異常に備えた設計
+### 傾きと位置を別々に直す小型機（Crazyflie）
 
-2024年 · Pivotal
+2025年 · ビットクレイズ
 
-飛ぶ仕組みが故障した場合にも備えた機体があります。Pivotal は2024年に、その機体の発売を発表しました。飛行制御（飛び方を調整する仕組み）を3重化しています。自動離着陸と、非常時に機体ごと降りるためのパラシュートも備えます。この仕組みを頭に着ける機械に使えるかは、この機体では示していません。
+標準の制御では、傾きと向きの計算は毎秒500回です。位置と速さは毎秒100回です。公開した制御の説明書とコードで確認できます。傾きと位置を別々の速さで直す、小型機の制御です。
 
-- [発売時の設計説明](<https://www.pivotal.aero/newsroom/pivotal-starts-selling-helix-the-first-production-light-evtol-aircraft-in-the-us>)
-- [保護機能](<https://www.pivotal.aero/personal>)
+- [傾きと位置の制御の説明書](<https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/functional-areas/sensor-to-control/controllers/>)
+- [ビットクレイズの公開コード 2025.02](<https://github.com/bitcraze/crazyflie-firmware/blob/2025.02/src/modules/src/controller/controller_pid.c>)
 
 ## データと物差し
 
@@ -65,59 +162,18 @@
 
 - **Swift の計測データと解析コード**　実際のコースで人と機体の飛行を比べたときの記録を使えます。結果を調べるために使った解析コードもあります。
   - [データの配布](<https://zenodo.org/records/7955278>)
-- **PX4 の異常時の動作を試す環境**　飛行を止める条件や、着地までの機体の動きを調べるときに読めます。機体を飛ばさず、シミュレーション（機体の動きを計算で再現する方法）で調べられます。
-  - [異常時のシミュレーション](<https://docs.px4.io/main/en/simulation/failsafes>)
-  - [制御ソフトのコード](<https://github.com/PX4/PX4-Autopilot>)
 
 ### どう測るか
 
 - **同じ場所にいるときのずれ**　空中で止まるときは、上下と横のずれを分けて記録します。DJI の仕様では、カメラなどによる位置推定と衛星測位の数値を別々に示しています。数値を記録するときは、重量やガード（羽の周りを覆う保護部品）の条件も添えます。
   - [位置精度と飛行条件](<https://www.dji.com/se/neo-2/specs?set_region=SE>)
-- **異常から着地するまで**　異常が出てから地面に着くまで、何が起きたかを記録します。位置を推定できなくなった時刻を残します。着地時の水平・鉛直速度（横向きと真上・真下向きの速さ）も記録します。考えられる原因がどれくらい確かかは、別に記録します。
-  - [事故調査の観測と推定](<https://www.nasa.gov/missions/mars-2020-perseverance/ingenuity-helicopter/nasa-performs-first-aircraft-accident-investigation-on-another-world/>)
-  - [PX4 の模擬試験](<https://docs.px4.io/main/en/simulation/failsafes>)
-  - [PX4 のコード](<https://github.com/PX4/PX4-Autopilot>)
 - **姿勢を戻す時間**　図鑑では、重さが片側に寄ったとき、機体がどれだけ傾くかを見ます。最も大きい傾きと、基準の傾きに戻るまでの秒数を、計算上の結果として記録します。
 
 ## まだ解けていない壁
 
-- 目印の少ない地面では、飛ぶのをやめた後の減速も問題になります。どの条件なら十分に減速して着地できるかは、まだ分かりません。
-- 頭だけで人を支える機械では、異常が起きたとき、どう着地すればよいかは分かりません。
+- 地上の目印が少ないと、空中で位置を見失う場合があります。
+- 飛ぶ装置の下で人が動くと、重さがかかる位置が変わります。その揺れも含めて直す必要があります。
 
 ## この研究が効く道具と機能
 
-- [タケコプター](<../../dougu/takecopter/README.md>)／空の同じ場所にとどまれる　地面などを手がかりに機体の位置を測ります。目指す位置からずれた分に合わせて、力を配り直します。
-- [タケコプター](<../../dougu/takecopter/README.md>)／行きたい方へ向きを変えられる　傾きと向きを測ります。姿勢を変えながら、行きたい方向へ進めるかを調べます。
-- [タケコプター](<../../dougu/takecopter/README.md>)／何かがこわれても、落ち着いて降りられる　地上の目印を見失ったり、部品が働かなくなったりしたときの備えを考えます。飛行をやめ、どのように地面に降りられるかを調べます。
-
-## この研究に関わる問い
-
-### [どこに重さを置くと傾きやすいか](<../../dougu/takecopter/README.md#toi-1>)
-
-タケコプター
-
-- 出来たと言える条件　紙の左右で同じ位置に重さを置いた場合と、片方を外へずらした場合を比べます。左右それぞれで3回試し、目印と傾いた向きを表に残します。
-- 向いている人　だれでも。厚紙と消しゴムで試せます。
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/38>)
-
-### [重心がずれたとき、姿勢を保てるか](<../../dougu/takecopter/README.md#toi-3>)
-
-タケコプター
-
-- 出来たと言える条件　仮想機体で、重心の左右の位置を3段階変えます。最も大きい傾きと、元の姿勢に戻るまでの復帰時間を、同じ条件で各5回記録します。元の姿勢に戻せない設定も書きます。
-- 向いている人　シミュレーターを使える人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/40>)
-
-### [地面の目印が消えたらどう止めるか](<../../dougu/takecopter/README.md#toi-5>)
-
-タケコプター
-
-- 出来たと言える条件　仮想機体で、目印が多い地面と少ない地面を比べます。異常の検知（異常に気づくこと）までの時間と着地速度を、地面ごとに10件ずつ示します。検知できなかった例も残します。
-- 向いている人　画像処理や制御を調べる人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/42>)
-
-## GitHub で案と試した記録を見る
-
-- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E7%A9%BA%E4%B8%AD%E3%81%A7%E3%81%8B%E3%81%9F%E3%82%80%E3%81%8B%E3%81%9A%E3%80%81%E5%AE%89%E5%85%A8%E3%81%AB%E9%99%8D%E3%82%8A%E3%82%8B%22>)
-- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E7%A9%BA%E4%B8%AD%E3%81%A7%E3%81%8B%E3%81%9F%E3%82%80%E3%81%8B%E3%81%9A%E3%80%81%E5%AE%89%E5%85%A8%E3%81%AB%E9%99%8D%E3%82%8A%E3%82%8B%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E7%A9%BA%E4%B8%AD%E3%81%A7%E3%81%8B%E3%81%9F%E3%82%80%E3%81%8B%E3%81%9A%E3%80%81%E5%AE%89%E5%85%A8%E3%81%AB%E9%99%8D%E3%82%8A%E3%82%8B&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E7%A9%BA%E4%B8%AD%E3%81%A7%E3%81%8B%E3%81%9F%E3%82%80%E3%81%8B%E3%81%9A%E3%80%81%E5%AE%89%E5%85%A8%E3%81%AB%E9%99%8D%E3%82%8A%E3%82%8B%E3%80%8F%0A%0A>)
-- [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/hiko-no-shisei-to-chakuchi/>)
+- [タケコプター](<../../dougu/takecopter/README.md>)／空中で止まり、向きを変える　頭の装置に体がつながった状態で、揺れをおさえ、位置と向きを保つことに役立ちます。

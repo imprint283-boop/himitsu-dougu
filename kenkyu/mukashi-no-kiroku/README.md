@@ -1,18 +1,127 @@
-図鑑の頁：研究『昔の記録を探す』
+[図鑑の研究「昔の記録を探す」を読む](<https://himitsu-dougu-zukan.pages.dev/#r-mukashi-no-kiroku>)
 
 # 昔の記録を探す
 
-日付と場所を手がかりに、残っている資料を探し出す
+## この研究に関わる問い
 
-調べた日　2026年12月7日
+### [写真と計算の絵が見分けられるか](<#toi-mirai-wo-yosoku-photos-versus-simulations>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　写真と計算の絵を見本の説明から選び、どこまで分かるかを示す短い表示文を考えてみてください。
+- **コードや装置を動かして試す**　観測・計算・資料無しを各5件そろえ、種類の表示を出す場合と隠す場合の正答数を比べてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/52>)
+
+### [前後の絵から言えないことを見分けられるか](<#toi-mukashi-no-kiroku-limits-of-before-and-after>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　公園の前後の絵を見て、数えられることと絵だけでは時期が決まらないことをそれぞれ書いてみてください。
+- **コードや装置を動かして試す**　二組の公園の絵で物の数と増えた時期を尋ね、数の正答と時期を保留した答えを別々に数えてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/51>)
+
+### [欲しい年に近い記録を出せるか](<#toi-mukashi-no-kiroku-nearby-year>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　同じ場所の資料一覧で欠けた年を一つ選び、最も近い資料の年をどう表示するか考えてみてください。
+- **コードや装置を動かして試す**　欠けた年10件で検索を動かし、前後で近い資料の日付と、違う年を同じ年として出した件数を記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/53>)
+
+### [古い版を本当にそのまま取り出せる？](<#toi-mukashi-no-kiroku-original-version>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　画像の版の履歴から、どの版を戻したいかと、答え合わせに使う元ファイルの組を用意してみてください。
+- **コードや装置を動かして試す**　三つの版がある画像を二回復元し、元の版と復元後のSHA-256を照らし合わせてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/46>)
+
+### [記録の空白を空白のまま渡せる？](<#toi-mukashi-no-kiroku-preserve-gaps>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　日記の見本を読んで、日付・観察・想像が混ざって見える行に印を付けてみてください。
+- **コードや装置を動かして試す**　作った日記10件の見せ方を三つの欄に分け、二人が資料のない記述を事実として選ばないか試してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/23>)
+
+- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E6%98%94%E3%81%AE%E8%A8%98%E9%8C%B2%E3%82%92%E6%8E%A2%E3%81%99%22>)
+- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E6%98%94%E3%81%AE%E8%A8%98%E9%8C%B2%E3%82%92%E6%8E%A2%E3%81%99%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E6%98%94%E3%81%AE%E8%A8%98%E9%8C%B2%E3%82%92%E6%8E%A2%E3%81%99%E3%80%8F%0A%0A>)
+- [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/mukashi-no-kiroku/>)
 
 ## 何を解く研究か
 
+日付と場所を手がかりに、残っている資料を探し出す
+
 知りたい時点に、何が記録されているかを探します。日記や写真、衛星画像（人工衛星が地上を写した画像）、ウェブ頁を使います。見つけた資料で分かる範囲を読み取ります。書かれていない出来事や後からの推測は、記録の内容と分けて扱います。
+
+調べた日　2026年12月7日
 
 ## 今どこまで来た？
 
 地上の景色が年ごとにどう変わったかを、動画で見られます。Google Earth Timelapse の2021年の更新では、1984〜2020年の2,400万枚を超える衛星画像を使いました。
+
+## 問いの測り方と条件
+
+<a name="toi-mirai-wo-yosoku-photos-versus-simulations"></a>
+
+### 写真と計算の絵が見分けられるか
+
+再現した絵の画質と、その絵と証拠になる資料を見分けやすいかは、別々に確かめます。
+
+- 越えたと言える線　観測記録、計算で作った絵、資料がない例を各5件用意します。種類を示す表示を付けた場合と付けない場合で、正答数を残します。
+- 向いている人　表示を作る人と、見て試す人
+
+- [タイムマシンの研究室](<../../dougu/time-machine/README.md#toi-mirai-wo-yosoku-photos-versus-simulations>)
+- 関連する研究　[これから起きる事を、計算で予想する](<../../kenkyu/mirai-wo-yosoku/README.md>)
+
+<a name="toi-mukashi-no-kiroku-limits-of-before-and-after"></a>
+
+### 前後の絵から言えないことを見分けられるか
+
+記録がない所を物語で埋めると、見た人が事実だと思い込むかを確かめます。
+
+- 越えたと言える線　紙の公園を2組使い、いくつ増えたか、いつ増えたかを聞いて、答えを残します。数を答えられたかと、増えた時期は絵だけでは決められないと答えられたかは、別々に記録します。
+- 向いている人　だれでも。紙で試せます。
+
+- [タイムマシンの研究室](<../../dougu/time-machine/README.md#toi-mukashi-no-kiroku-limits-of-before-and-after>)
+
+<a name="toi-mukashi-no-kiroku-nearby-year"></a>
+
+### 欲しい年に近い記録を出せるか
+
+見たい年を撮影した年と取り違えると、別の年の資料がその年の証拠として引用されてしまいます。
+
+- 越えたと言える線　同じ場所で、記録が欠けている年を10件用意します。前後のうち近い資料を日付付きで出します。同じ年の記録だと誤って表示した件数が0件なら、出来たと言えます。
+- 向いている人　プログラムを書ける人
+
+- [タイムマシンの研究室](<../../dougu/time-machine/README.md#toi-mukashi-no-kiroku-nearby-year>)
+
+<a name="toi-mukashi-no-kiroku-original-version"></a>
+
+### 古い版を本当にそのまま取り出せる？
+
+名前が同じでも、ファイルの中身が当時の版と違うことがあります。
+
+- 越えたと言える線　3つの版がある画像を2回復元します。復元したファイルと選んだ元のファイルで、中身の指紋（SHA-256 で計算した値）が一致すれば出来たと言えます。
+- 向いている人　パソコンを使う人
+
+- [タイムふろしきの研究室](<../../dougu/time-furoshiki/README.md#toi-mukashi-no-kiroku-original-version>)
+
+<a name="toi-mukashi-no-kiroku-preserve-gaps"></a>
+
+### 記録の空白を空白のまま渡せる？
+
+文章が自然なほど、元の記録にないことも事実のように見えやすくなります。
+
+- 越えたと言える線　作った日記10件で、日付、見えた事、想像を別々に示します。読んだ二人が、資料の無い記述を事実として選ばなければ、出来たと言えます。
+- 向いている人　だれでも
+
+- [人生やりなおし機の研究室](<../../dougu/jinsei-yarinaoshi-ki/README.md#toi-mukashi-no-kiroku-preserve-gaps>)
 
 ## いちばん進んだ仕組み
 
@@ -77,51 +186,3 @@
 - [人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)／昔の自分がしたことを見返せる　日付と写真を手がかりに、昔の記録を探します。思い出したことと、写真を見て推測したことを分けます。
 - [タイムふろしき](<../../dougu/time-furoshiki/README.md>)／前の記録をえらんで戻せる　タイムふろしきのように前の状態を選んで戻すために、以前の記録を使います。保存した日時を手がかりに、残っていた版を選びます。その版から内容を取り出します。
 - [タイムマシン](<../../dougu/time-machine/README.md>)／見たい年の景色を開ける　見たい年と場所が一致する衛星画像や保存記録を探します。その資料から、その時代の景色を見つけます。
-
-## この研究に関わる問い
-
-### [記録の空白を空白のまま渡せる？](<../../dougu/jinsei-yarinaoshi-ki/README.md#toi-4>)
-
-人生やりなおし機
-
-- 出来たと言える条件　作った日記10件で、日付、見えた事、想像を別々に示します。読んだ二人が、資料の無い記述を事実として選ばなければ、出来たと言えます。
-- 向いている人　だれでも
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/23>)
-
-### [古い版を本当にそのまま取り出せる？](<../../dougu/time-furoshiki/README.md#toi-2>)
-
-タイムふろしき
-
-- 出来たと言える条件　3つの版がある画像を2回復元します。復元したファイルと選んだ元のファイルで、中身の指紋（SHA-256 で計算した値）が一致すれば出来たと言えます。
-- 向いている人　パソコンを使う人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/46>)
-
-### [前後の絵から言えないことを見分けられるか](<../../dougu/time-machine/README.md#toi-1>)
-
-タイムマシン
-
-- 出来たと言える条件　紙の公園を2組使い、いくつ増えたか、いつ増えたかを聞いて、答えを残します。数を答えられたかと、増えた時期は絵だけでは決められないと答えられたかは、別々に記録します。
-- 向いている人　だれでも。紙で試せます。
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/51>)
-
-### [写真と計算の絵が見分けられるか](<../../dougu/time-machine/README.md#toi-2>)
-
-タイムマシン
-
-- 出来たと言える条件　観測記録、計算で作った絵、資料がない例を各5件用意します。種類を示す表示を付けた場合と付けない場合で、正答数を残します。
-- 向いている人　表示を作る人と、見て試す人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/52>)
-
-### [欲しい年に近い記録を出せるか](<../../dougu/time-machine/README.md#toi-3>)
-
-タイムマシン
-
-- 出来たと言える条件　同じ場所で、記録が欠けている年を10件用意します。前後のうち近い資料を日付付きで出します。同じ年の記録だと誤って表示した件数が0件なら、出来たと言えます。
-- 向いている人　プログラムを書ける人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/53>)
-
-## GitHub で案と試した記録を見る
-
-- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E6%98%94%E3%81%AE%E8%A8%98%E9%8C%B2%E3%82%92%E6%8E%A2%E3%81%99%22>)
-- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E6%98%94%E3%81%AE%E8%A8%98%E9%8C%B2%E3%82%92%E6%8E%A2%E3%81%99%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E6%98%94%E3%81%AE%E8%A8%98%E9%8C%B2%E3%82%92%E6%8E%A2%E3%81%99&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E6%98%94%E3%81%AE%E8%A8%98%E9%8C%B2%E3%82%92%E6%8E%A2%E3%81%99%E3%80%8F%0A%0A>)
-- [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/mukashi-no-kiroku/>)

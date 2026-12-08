@@ -1,18 +1,66 @@
-図鑑の頁：研究『写真の欠けた所を補う』
+[図鑑の研究「写真の欠けた所を補う」を読む](<https://himitsu-dougu-zukan.pages.dev/#r-shashin-no-keson>)
 
 # 写真の欠けた所を補う
 
-写真の欠けた所を、周りの様子を手がかりに描き足す
+## この研究に関わる問い
 
-調べた日　2026年12月7日
+### [隠れた模様を当てられる？](<#toi-shashin-no-keson-hidden-pattern>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　模様の途切れた紙を見て、線の続きが読めそうな箇所と合図が判断しづらい箇所を選んでみてください。
+- **コードや装置を動かして試す**　紙の探偵遊びを三回行って、線がつながった回数と合図が合った回数を別々に数えてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/45>)
+
+### [補った場所が分かる見せ方は？](<#toi-shashin-no-keson-visible-reconstruction>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　画像の見本を読み、補った場所が分かりづらい例から、元の場所と区別する表示を一つ提案してみてください。
+- **コードや装置を動かして試す**　見本10件を初めて見る五人に見せ、元からある場所と補った場所を正しく見分けた件数を記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/47>)
+
+- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%86%99%E7%9C%9F%E3%81%AE%E6%AC%A0%E3%81%91%E3%81%9F%E6%89%80%E3%82%92%E8%A3%9C%E3%81%86%22>)
+- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%86%99%E7%9C%9F%E3%81%AE%E6%AC%A0%E3%81%91%E3%81%9F%E6%89%80%E3%82%92%E8%A3%9C%E3%81%86%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%86%99%E7%9C%9F%E3%81%AE%E6%AC%A0%E3%81%91%E3%81%9F%E6%89%80%E3%82%92%E8%A3%9C%E3%81%86%E3%80%8F%0A%0A>)
+- [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/shashin-no-keson/>)
 
 ## 何を解く研究か
 
+写真の欠けた所を、周りの様子を手がかりに描き足す
+
 写真が傷んだときに、残っている部分を手がかりにして、欠けた所を補う研究です。傷や汚れのある写真で、見えなくなった所に何があったかを推定します。文字を読むときも、資料に残っていた線と、計算で補った線を分けて確かめます。
+
+調べた日　2026年12月7日
 
 ## 今どこまで来た？
 
 小さい画像で学ばせた方法を、より大きな画像でも比べた研究があります。画像の細かさを表すときは、画素（画像を作る小さな点）の数を見ます。LaMa の訓練には256×256画素の画像を使いました。論文の図6では、2048画素までの画像を比べています。
+
+## 問いの測り方と条件
+
+<a name="toi-shashin-no-keson-hidden-pattern"></a>
+
+### 隠れた模様を当てられる？
+
+周りを見て分かることと、元の絵がなければ分からないことの違いを体験できます。
+
+- 越えたと言える線　紙の探偵遊びを3回行います。線がつながった回数と、合図が合った回数を分けて残します。
+- 向いている人　だれでも
+
+- [タイムふろしきの研究室](<../../dougu/time-furoshiki/README.md#toi-shashin-no-keson-hidden-pattern>)
+
+<a name="toi-shashin-no-keson-visible-reconstruction"></a>
+
+### 補った場所が分かる見せ方は？
+
+分からない所まで本物に見えると、資料を使う人はどこまで信用できるか判断しにくくなります。
+
+- 越えたと言える線　初めて見る5人に見本を見せ、元からある場所か、補った場所かを答えてもらいます。見本10件中8件以上で正しく見分けられれば、出来たと言えます。
+- 向いている人　表示を作る人
+
+- [タイムふろしきの研究室](<../../dougu/time-furoshiki/README.md#toi-shashin-no-keson-visible-reconstruction>)
 
 ## いちばん進んだ仕組み
 
@@ -71,29 +119,4 @@
 
 ## この研究が効く道具と機能
 
-- [ほんやくコンニャク](<../../dougu/honyaku-konnyaku/README.md>)／大昔の人とも話せる　ほんやくコンニャクで大昔の言葉を訳すことを考えるとき、傷んだ文字資料はそのままだと読みにくいことがあります。画像の欠けた所を補う研究は、翻訳に回せる字を読み取る手がかりになります。
 - [タイムふろしき](<../../dougu/time-furoshiki/README.md>)／古い写真の写しを見やすくできる　タイムふろしきで古い写真を前の姿に近づけるように、写真の写しを見やすくする研究です。すじや汚れを処理します。消えた所は、周りに残っている部分を手がかりに補います。
-
-## この研究に関わる問い
-
-### [隠れた模様を当てられる？](<../../dougu/time-furoshiki/README.md#toi-1>)
-
-タイムふろしき
-
-- 出来たと言える条件　紙の探偵遊びを3回行います。線がつながった回数と、合図が合った回数を分けて残します。
-- 向いている人　だれでも
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/45>)
-
-### [補った場所が分かる見せ方は？](<../../dougu/time-furoshiki/README.md#toi-3>)
-
-タイムふろしき
-
-- 出来たと言える条件　初めて見る5人に見本を見せ、元からある場所か、補った場所かを答えてもらいます。見本10件中8件以上で正しく見分けられれば、出来たと言えます。
-- 向いている人　表示を作る人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/47>)
-
-## GitHub で案と試した記録を見る
-
-- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%86%99%E7%9C%9F%E3%81%AE%E6%AC%A0%E3%81%91%E3%81%9F%E6%89%80%E3%82%92%E8%A3%9C%E3%81%86%22>)
-- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%86%99%E7%9C%9F%E3%81%AE%E6%AC%A0%E3%81%91%E3%81%9F%E6%89%80%E3%82%92%E8%A3%9C%E3%81%86%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E5%86%99%E7%9C%9F%E3%81%AE%E6%AC%A0%E3%81%91%E3%81%9F%E6%89%80%E3%82%92%E8%A3%9C%E3%81%86&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%86%99%E7%9C%9F%E3%81%AE%E6%AC%A0%E3%81%91%E3%81%9F%E6%89%80%E3%82%92%E8%A3%9C%E3%81%86%E3%80%8F%0A%0A>)
-- [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/shashin-no-keson/>)

@@ -1,18 +1,150 @@
-図鑑の頁：研究『場所を見分ける』
+[図鑑の研究「場所を見分ける」を読む](<https://himitsu-dougu-zukan.pages.dev/#r-basho-wo-miwakeru>)
 
 # 場所を見分ける
 
-同じ名前の場所や、似た形の物の中から、探している1つを選ぶ
+## この研究に関わる問い
 
-調べた日　2026年12月7日
+### [名前が同じ場所を選び分けられるか](<#toi-basho-wo-erabu-same-name-library>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　同じ図書館名が並ぶ紙の札を見て、町名と入口の絵のどちらが選び分けに使えるか書き出してみてください。
+- **コードや装置を動かして試す**　目的の町を先に伝え、名前だけの札と町名や入口の絵を添えた札を別々の5組ずつに見せ、誤りと手がかりを記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/14>)
+
+### [棚の名前だけで、早く出せる？](<#toi-basho-wo-miwakeru-labelled-shelves>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　注文札と棚の名前を読み、どの名前があると目当ての棚を早く絞れそうか紙に書いてみてください。
+- **コードや装置を動かして試す**　同じ注文を二つの棚の並べ方で各3回試し、めくった紙の数と取り違えを記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/57>)
+
+### [箱の中で重なった物を一つだけ出せる？](<#toi-basho-wo-miwakeru-single-pick>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　重なった物の写真から、目当てだけを取れそうな向きと、二重取りが起きそうな重ね方を指摘してみてください。
+- **コードや装置を動かして試す**　形の違う30個で拾い上げを試し、目標だけを無傷で取れた回数が27回以上かと、二重取り・手直しの回数を記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/62>)
+
+### [入口を使えるか、見るだけで分かるか](<#toi-deguchi-no-haba-wo-hakaru-entrance-screen>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　入口の写真から段差と幅を判断する手がかりを挙げ、判断を保留すべき写真も選んでみてください。
+- **コードや装置を動かして試す**　許可を得た入口5件で、画面からの判断を幅と段差の実測に照らし、手がかりがなかった件も記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/18>)
+
+### [しまい間違いは受け取り口で見つかる？](<#toi-hako-wo-hakobu-order-verification>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　注文札と品物の札を見比べ、棚の番号が合っても違う品を見つけられる情報を挙げてみてください。
+- **コードや装置を動かして試す**　注文と一致する10個と入れ違った10個を受け取り口で照合し、20件の正誤と誤判定の理由を記録してみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/59>)
+
+### [初めて開く人を待たせないか](<#toi-keshiki-wo-rittai-ni-first-view-delay>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　表示の記録を読み、場面を開く操作と、何の絵か分かる最初の表示をどこで区切るか決めてみてください。
+- **コードや装置を動かして試す**　同じ3場面を初回と再表示でそれぞれ20回測り、絵が分かるまでの中央値と95パーセンタイルを比べてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/16>)
+
+- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E5%88%86%E3%81%91%E3%82%8B%22>)
+- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E5%88%86%E3%81%91%E3%82%8B%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E5%88%86%E3%81%91%E3%82%8B%E3%80%8F%0A%0A>)
+- [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/basho-wo-miwakeru/>)
 
 ## 何を解く研究か
 
+同じ名前の場所や、似た形の物の中から、探している1つを選ぶ
+
 同じ名前の場所や、見た目が似た物の中から、目的のものを選ぶ研究です。地図に載っている地点や、棚の目印が手がかりになります。カメラで撮った物の形も使います。
+
+調べた日　2026年12月7日
 
 ## 今どこまで来た？
 
 遠くの通りを、撮った写真で下見できます。ストリートビューでは2022年に、100を超える国・地域で2,200億枚を超える画像が報告されました。
+
+## 問いの測り方と条件
+
+<a name="toi-basho-wo-erabu-same-name-library"></a>
+
+### 名前が同じ場所を選び分けられるか
+
+検索で場所が見つかっても、行きたい入口を選べなければ役に立ちません。
+
+- 越えたと言える線　同じ図書館名だけの札と、町の名前や入口の絵もある札を用意します。札の種類ごとに、別々の5組が選んだ結果を残します。どちらの場合も、目的の町は先に伝えます。選び間違いと、何を手がかりに選んだかを残します。
+- 向いている人　だれでも。紙の絵で試せます。
+
+- [どこでもドアの研究室](<../../dougu/dokodemo-door/README.md#toi-basho-wo-erabu-same-name-library>)
+- 関連する研究　[地図で行き先の位置を決める](<../../kenkyu/basho-wo-erabu/README.md>)
+
+<a name="toi-basho-wo-miwakeru-labelled-shelves"></a>
+
+### 棚の名前だけで、早く出せる？
+
+たくさんしまえることより、しまった場所が分かることが役に立つ場面もあります。
+
+- 越えたと言える線　紙の注文遊びを、2つの並べ方で各3回行います。めくった紙の数と間違いを表にまとめます。
+- 向いている人　だれでも
+
+- [四次元ポケットの研究室](<../../dougu/yojigen-pocket/README.md#toi-basho-wo-miwakeru-labelled-shelves>)
+
+<a name="toi-basho-wo-miwakeru-single-pick"></a>
+
+### 箱の中で重なった物を一つだけ出せる？
+
+棚から正しい箱が届いたあとも、箱の中から欲しい物を1個選ぶ必要があります。
+
+- 越えたと言える線　形の違う30個の物を使い、重ね方を変えて試します。目標の物だけを無傷で取り出せた回数が27回以上なら、出来たと言えます。二重取りと、人が直した回数も残します。
+- 向いている人　ロボットを作る人
+
+- [四次元ポケットの研究室](<../../dougu/yojigen-pocket/README.md#toi-basho-wo-miwakeru-single-pick>)
+
+<a name="toi-deguchi-no-haba-wo-hakaru-entrance-screen"></a>
+
+### 入口を使えるか、見るだけで分かるか
+
+建物の中央に着いても、自分が通れる入口を選べるとは限りません。
+
+- 越えたと言える線　段差と入口の幅の実測値（実際に測った値）がある5件を使います。画面を見てその入口を使えるか判断し、結果を実測と比べます。画面からは判断する手がかりが得られなかった例も書きます。
+- 向いている人　調べる人と、施設の許可を得て測れる人
+
+- [どこでもドアの研究室](<../../dougu/dokodemo-door/README.md#toi-deguchi-no-haba-wo-hakaru-entrance-screen>)
+- 関連する研究　[写真から、立体の景色を作る](<../../kenkyu/keshiki-wo-rittai-ni/README.md>)、[出口の通れる幅を測る](<../../kenkyu/deguchi-no-haba-wo-hakaru/README.md>)
+
+<a name="toi-hako-wo-hakobu-order-verification"></a>
+
+### しまい間違いは受け取り口で見つかる？
+
+棚の番号だけで選ぶと、箱が入れ替わったときに違う物を取り出してしまいます。
+
+- 越えたと言える線　図鑑の試作で、注文と一致する10個と入れ違った10個を受け取り口で照合（注文と照らし合わせること）します。20件すべてを正しく判定できれば、出来たと言えます。
+- 向いている人　在庫の仕組みを作る人
+
+- [四次元ポケットの研究室](<../../dougu/yojigen-pocket/README.md#toi-hako-wo-hakobu-order-verification>)
+- 関連する研究　[倉庫の箱を、手元まで運ぶ](<../../kenkyu/hako-wo-hakobu/README.md>)
+
+<a name="toi-keshiki-wo-rittai-ni-first-view-delay"></a>
+
+### 初めて開く人を待たせないか
+
+待ち時間の平均値だけを見ても、ときどき長く待つことには気づきにくいです。
+
+- 越えたと言える線　同じ3場面を使い、初回と再表示でそれぞれ20回測ります。場面が分かる絵が出るまでの、中央値と95パーセンタイルを出します。
+- 向いている人　プログラムを書ける人
+
+- [どこでもドアの研究室](<../../dougu/dokodemo-door/README.md#toi-keshiki-wo-rittai-ni-first-view-delay>)
+- 関連する研究　[写真から、立体の景色を作る](<../../kenkyu/keshiki-wo-rittai-ni/README.md>)
 
 ## いちばん進んだ仕組み
 
@@ -51,6 +183,14 @@
 - [製品発表と条件](<https://www.apple.com/jp/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/>)
 - [製品ページ・注記](<https://www.apple.com/jp/airtag/>)
 
+### 札とカメラでかくれた品を取る腕（RFusion）
+
+2021年 · Boroushaki・Perper・Nachin・Rodriguez・Adib
+
+台の上で、札が付いた品の場所を電波とカメラでしぼりました。五つの置き方を合わせ、50回中48回で取れました。番号を先に指定した札が付き、腕が届く台の上にある品を取る試験です。
+
+- [論文、9.5節・表2](<https://www.mit.edu/~fadel/papers/RFusion-paper.pdf>)
+
 ## データと物差し
 
 ### 使えるデータ
@@ -72,64 +212,4 @@
 
 ## この研究が効く道具と機能
 
-- [どこでもドア](<../../dougu/dokodemo-door/README.md>)／行きたい場所を選べる　地名と写真を照らし合わせて、ドアを開きたい入口を選びます。
-- [どこでもドア](<../../dougu/dokodemo-door/README.md>)／向こうの景色を見回せる　どこでもドアを開く前に、向こうの通りの様子を見回せるようにします。この研究では、写真を撮った地点から周りを見渡す方法が手がかりになります。
-- [どこでもドア](<../../dougu/dokodemo-door/README.md>)／出る前に足元を確かめられる　どこでもドアをくぐる前に、向こうの足元を確かめます。写真に写った歩道や入口は下見できます。写真で分かることと、今の状況は別に確かめます。
-- [四次元ポケット](<../../dougu/yojigen-pocket/README.md>)／必要な物がどこか分かる　棚の名前や、置き場所を示すタグ、写真に写った品物の姿を手がかりに、欲しい物を探します。
-- [四次元ポケット](<../../dougu/yojigen-pocket/README.md>)／ほしい物だけ選んで出せる　四次元ポケットから、頼んだ物だけを出せるかを確かめます。カメラなどで物を見分け、注文した一つを選べたかを調べます。
-
-## この研究に関わる問い
-
-### [名前が同じ場所を選び分けられるか](<../../dougu/dokodemo-door/README.md#toi-1>)
-
-どこでもドア
-
-- 出来たと言える条件　同じ図書館名だけの札と、町の名前や入口の絵もある札を用意します。札の種類ごとに、別々の5組が選んだ結果を残します。どちらの場合も、目的の町は先に伝えます。選び間違いと、何を手がかりに選んだかを残します。
-- 向いている人　だれでも。紙の絵で試せます。
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/14>)
-
-### [初めて開く人を待たせないか](<../../dougu/dokodemo-door/README.md#toi-3>)
-
-どこでもドア
-
-- 出来たと言える条件　同じ3場面を使い、初回と再表示でそれぞれ20回測ります。場面が分かる絵が出るまでの、中央値と95パーセンタイルを出します。
-- 向いている人　プログラムを書ける人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/16>)
-
-### [入口を使えるか、見るだけで分かるか](<../../dougu/dokodemo-door/README.md#toi-5>)
-
-どこでもドア
-
-- 出来たと言える条件　段差と入口の幅の実測値（実際に測った値）がある5件を使います。画面を見てその入口を使えるか判断し、結果を実測と比べます。画面からは判断する手がかりが得られなかった例も書きます。
-- 向いている人　調べる人と、施設の許可を得て測れる人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/18>)
-
-### [棚の名前だけで、早く出せる？](<../../dougu/yojigen-pocket/README.md#toi-1>)
-
-四次元ポケット
-
-- 出来たと言える条件　紙の注文遊びを、2つの並べ方で各3回行います。めくった紙の数と間違いを表にまとめます。
-- 向いている人　だれでも
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/57>)
-
-### [しまい間違いは受け取り口で見つかる？](<../../dougu/yojigen-pocket/README.md#toi-3>)
-
-四次元ポケット
-
-- 出来たと言える条件　図鑑の試作で、注文と一致する10個と入れ違った10個を受け取り口で照合（注文と照らし合わせること）します。20件すべてを正しく判定できれば、出来たと言えます。
-- 向いている人　在庫の仕組みを作る人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/59>)
-
-### [箱の中で重なった物を一つだけ出せる？](<../../dougu/yojigen-pocket/README.md#toi-6>)
-
-四次元ポケット
-
-- 出来たと言える条件　形の違う30個の物を使い、重ね方を変えて試します。目標の物だけを無傷で取り出せた回数が27回以上なら、出来たと言えます。二重取りと、人が直した回数も残します。
-- 向いている人　ロボットを作る人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/62>)
-
-## GitHub で案と試した記録を見る
-
-- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E5%88%86%E3%81%91%E3%82%8B%22>)
-- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E5%88%86%E3%81%91%E3%82%8B%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E5%88%86%E3%81%91%E3%82%8B&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%A0%B4%E6%89%80%E3%82%92%E8%A6%8B%E5%88%86%E3%81%91%E3%82%8B%E3%80%8F%0A%0A>)
-- [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/basho-wo-miwakeru/>)
+- [四次元ポケット](<../../dougu/yojigen-pocket/README.md>)／ほしい物を選んで出す　電波で読める札やカメラで、同じ棚にある物を見分けます。探し当てた品の位置を、物を取る腕に渡します。

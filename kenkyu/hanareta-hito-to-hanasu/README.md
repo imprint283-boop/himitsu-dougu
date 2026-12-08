@@ -1,18 +1,46 @@
-図鑑の頁：研究『離れた人と話す』
+[図鑑の研究「離れた人と話す」を読む](<https://himitsu-dougu-zukan.pages.dev/#r-hanareta-hito-to-hanasu>)
 
 # 離れた人と話す
 
-遠くにいる人の声と表情を、目の前にいるように届ける
+## この研究に関わる問い
 
-調べた日　2026年12月7日
+### [録画をライブと間違えないか](<#toi-hanareta-hito-to-hanasu-live-status>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　録画・ライブ・通信切断の見本を読み、古い映像を今の映像と取り違えそうな表示を指摘してみてください。
+- **コードや装置を動かして試す**　三つの状態を各5例用意し、表示を見た人の答えを正解と照らし合わせてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/17>)
+
+- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E9%9B%A2%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%A8%E8%A9%B1%E3%81%99%22>)
+- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E9%9B%A2%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%A8%E8%A9%B1%E3%81%99%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E9%9B%A2%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%A8%E8%A9%B1%E3%81%99%E3%80%8F%0A%0A>)
+- [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/hanareta-hito-to-hanasu/>)
 
 ## 何を解く研究か
 
+遠くにいる人の声と表情を、目の前にいるように届ける
+
 離れた場所にいる相手と、声や映像をその場でやりとりします。相手の姿を立体に映すときは、顔の向きや視線をどこまで自然に合わせられるかも調べます。
+
+調べた日　2026年12月7日
 
 ## 今どこまで来た？
 
 離れた相手の姿を立体に映し、平面で話す場合と利用者の反応を比べた研究があります。Project Starline の試作機は65インチの画面を使います。画面の解像度（絵の細かさ）は8Kです。更新の速さは60 Hz（毎秒書き換える回数）です。従来の2D会議（平面の映像で話す会議）と比べました。
+
+## 問いの測り方と条件
+
+<a name="toi-hanareta-hito-to-hanasu-live-status"></a>
+
+### 録画をライブと間違えないか
+
+今、足元が空いているかを判断するときに、古い映像を使わずにすむようにします。
+
+- 越えたと言える線　撮影済み、ライブ、通信切断の3状態を各5例見せます。すべての状態を正しく見分けられる表示案と、それを確かめた試験記録がそろえば、出来たと言えます。
+- 向いている人　表示を作る人と見て試す人
+
+- [どこでもドアの研究室](<../../dougu/dokodemo-door/README.md#toi-hanareta-hito-to-hanasu-live-status>)
 
 ## いちばん進んだ仕組み
 
@@ -59,20 +87,4 @@
 
 ## この研究が効く道具と機能
 
-- [どこでもドア](<../../dougu/dokodemo-door/README.md>)／遠くの人とその場で話せる　どこでもドア越しに話すような会話を考えるために、離れた相手の声と表情をその場で届ける仕組みを調べます。おたがいの視線がどう合うかも調べます。
-
-## この研究に関わる問い
-
-### [録画をライブと間違えないか](<../../dougu/dokodemo-door/README.md#toi-4>)
-
-どこでもドア
-
-- 出来たと言える条件　撮影済み、ライブ、通信切断の3状態を各5例見せます。すべての状態を正しく見分けられる表示案と、それを確かめた試験記録がそろえば、出来たと言えます。
-- 向いている人　表示を作る人と見て試す人
-- [GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/17>)
-
-## GitHub で案と試した記録を見る
-
-- [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E9%9B%A2%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%A8%E8%A9%B1%E3%81%99%22>)
-- [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E9%9B%A2%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%A8%E8%A9%B1%E3%81%99%E3%80%91&labels=%E6%8A%80%E8%A1%93%3A%E9%9B%A2%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%A8%E8%A9%B1%E3%81%99&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E9%9B%A2%E3%82%8C%E3%81%9F%E4%BA%BA%E3%81%A8%E8%A9%B1%E3%81%99%E3%80%8F%0A%0A>)
-- [試した記録を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/hanareta-hito-to-hanasu/>)
+- [どこでもドア](<../../dougu/dokodemo-door/README.md>)／向こうの様子を見る　遠くにいる人の姿を、立体の窓のように映します。見る位置で角度を変える仕組みが、向こうの様子を映す部品の手がかりです。
