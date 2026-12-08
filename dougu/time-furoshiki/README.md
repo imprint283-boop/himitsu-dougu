@@ -60,18 +60,18 @@
    - [昔の記録を探す](<../../kenkyu/mukashi-no-kiroku/README.md>)
    - [写真の欠けた所を補う](<../../kenkyu/shashin-no-keson/README.md>)
 
-   同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（昔の自分がしたことを見返せる）、[タイムマシン](<../../dougu/time-machine/README.md>)（見たい年の景色を開ける）
+   同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（昔の自分がしたことを見返せる）
 
 3. **材料を動かして働きを戻す**　残った材料と補う材料を使い、点灯と外形を別々に調べられる現物を渡します。
    - [起きた事を、逆向きにたどる](<../../kenkyu/butsuri-no-jotai-wo-modosu/README.md>)
 
-   同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（本当に昔の体と時代へ戻れる）、[タイムマシン](<../../dougu/time-machine/README.md>)（昔の選び方を変えて、今へ戻れる）
+   同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（本当に昔の体と時代へ戻れる）
 
 4. **内外の変化を測り直す**　包みの内外と動作を比べます。違う所があればその測定値を次の操作へ返します。
    - [材料が古くなる様子を、早く調べる](<../../kenkyu/zairyo-no-rekka/README.md>)
    - [時間の進み方のちがいを測る](<../../kenkyu/tokei-no-susumi/README.md>)
 
-   同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（本当に昔の体と時代へ戻れる）、[タイムマシン](<../../dougu/time-machine/README.md>)（自分と待つ人で、進む時間に差をつけられる）
+   同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（本当に昔の体と時代へ戻れる）、[タイムマシン](<../../dougu/time-machine/README.md>)（自分の時間をゆっくりにして、未来へ速く進む）
 
 
 ## この道具に要る研究

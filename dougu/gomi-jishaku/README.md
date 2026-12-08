@@ -55,7 +55,7 @@
    - [場所を見分ける](<../../kenkyu/basho-wo-miwakeru/README.md>)
    - [昔の記録を探す](<../../kenkyu/mukashi-no-kiroku/README.md>)
 
-   同じ研究がつながる道具：[四次元ポケット](<../../dougu/yojigen-pocket/README.md>)（ほしい物を選んで出す）、[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（昔の自分がしたことを見返せる）、[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（前の記録をえらんで戻せる）、[タイムマシン](<../../dougu/time-machine/README.md>)（見たい年の景色を開ける）
+   同じ研究がつながる道具：[四次元ポケット](<../../dougu/yojigen-pocket/README.md>)（ほしい物を選んで出す）、[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（昔の自分がしたことを見返せる）、[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（前の記録をえらんで戻せる）
 
 2. **すき間越しに力を届ける**　対象の位置、素材、地面に応じて引き寄せる力を出し、現物を口へ動かします。
 3. **入った現物を確かめる**　入った品の番号を確認し、拾い残しと巻き込みを数えます。残った品の情報を次の狙いへ返します。

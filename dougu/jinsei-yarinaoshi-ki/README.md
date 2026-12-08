@@ -60,13 +60,13 @@
    - [時間の進み方のちがいを測る](<../../kenkyu/tokei-no-susumi/README.md>)
    - [起きた事を、逆向きにたどる](<../../kenkyu/butsuri-no-jotai-wo-modosu/README.md>)
 
-   同じ研究がつながる道具：[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（包んだ物だけ時間を逆にできる）、[タイムマシン](<../../dougu/time-machine/README.md>)（自分と待つ人で、進む時間に差をつけられる／昔の選び方を変えて、今へ戻れる）
+   同じ研究がつながる道具：[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（包んだ物だけ時間を逆にできる）、[タイムマシン](<../../dougu/time-machine/README.md>)（自分の時間をゆっくりにして、未来へ速く進む）
 
 2. **当時の周りをそろえる**　時点と場所を受けて、本人の新しい行動に応じる人や物をそろえる想定です。
    - [昔の記録を探す](<../../kenkyu/mukashi-no-kiroku/README.md>)
    - [同じ場面から、別の選び方をやり直す](<../../kenkyu/bunki-to-makimodoshi/README.md>)
 
-   同じ研究がつながる道具：[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（前の記録をえらんで戻せる）、[タイムマシン](<../../dougu/time-machine/README.md>)（見たい年の景色を開ける）、[もしもボックス](<../../dougu/moshimo-box/README.md>)（変える前の世界に戻して遊べる）
+   同じ研究がつながる道具：[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（前の記録をえらんで戻せる）、[もしもボックス](<../../dougu/moshimo-box/README.md>)（変える前の世界に戻して遊べる）
 
 3. **あとで知ったことを持ち越す**　後年の記憶や技能を、当時の本人が自力で動ける情報にする想定です。
    - [思い出す練習をする](<../../kenkyu/omoidasu-renshu/README.md>)

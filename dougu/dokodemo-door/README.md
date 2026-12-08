@@ -236,7 +236,7 @@
 
 この部品の研究の頁　[遠くへの近道を調べる](<../../kenkyu/jiku-no-chikamichi/README.md>)
 
-同じ研究がつながる道具：[タイムマシン](<../../dougu/time-machine/README.md>)（自分の体で、過去へ行ける）
+同じ研究がつながる道具：[タイムマシン](<../../dougu/time-machine/README.md>)（出発より前の時に着く）
 
 ## 4 人や物が通る
 
