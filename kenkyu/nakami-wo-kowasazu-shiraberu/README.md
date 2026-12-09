@@ -13,6 +13,15 @@
 
 [GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/92>)
 
+### [開けずに、動かない原因を当てられる？](<#toi-nakami-wo-kowasazu-shiraberu-wrapped-fault>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　公開されているCTの写真で原因だと思う場所に印を付け、資料にある確認結果と照らしてみてください。
+- **コードや装置を動かして試す**　設備のある担当者が同じ型の機械で、開ける前の予想と、開けて故障の原因を確かめた結果を表にしてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/111>)
+
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E7%89%A9%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%82%92%E3%80%81%E5%A3%8A%E3%81%95%E3%81%9A%E3%81%AB%E8%AA%BF%E3%81%B9%E3%82%8B%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E7%89%A9%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%82%92%E3%80%81%E5%A3%8A%E3%81%95%E3%81%9A%E3%81%AB%E8%AA%BF%E3%81%B9%E3%82%8B%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E7%89%A9%E3%81%AE%E4%B8%AD%E8%BA%AB%E3%82%92%E3%80%81%E5%A3%8A%E3%81%95%E3%81%9A%E3%81%AB%E8%AA%BF%E3%81%B9%E3%82%8B%E3%80%8F%0A%0A>)
 - [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/nakami-wo-kowasazu-shiraberu/>)
@@ -27,7 +36,7 @@
 
 ## 今どこまで来た？
 
-Yuらは2023年、蒸しパンを丸ごと撮って中の泡を見ました。画像を作る立体の点は一辺0.16 mmでした。
+X線CTで、パンの中の泡や、基板のはんだの割れを、形を残したまま見つけた例があります。何が見えるかは、材料や大きさで変わります。
 
 ## 問いの測り方と条件
 
@@ -42,6 +51,17 @@ Yuらは2023年、蒸しパンを丸ごと撮って中の泡を見ました。�
 
 - [バイバインの研究室](<../../dougu/baibain/README.md#toi-nakami-wo-kowasazu-shiraberu-filling-scans>)
 
+<a name="toi-nakami-wo-kowasazu-shiraberu-wrapped-fault"></a>
+
+### 開けずに、動かない原因を当てられる？
+
+X線CTに割れが写っても、それが故障の原因とは限りません。子どもや、設備のない人は家電を開けないでください。
+
+- 越えたと言える線　同じ型で動かなくなった機械を使います。先にCTの写真だけで、原因だと思う場所を記録します。設備のある専門家があとで故障を調べ、原因として確かめた場所と比べます。場所が合った台数と、外れた時に何が写っていたかを記録します。原因ではなかった割れが写った台数も数えます。
+- 向いている人　公開資料を読む人、故障解析の設備がある担当者
+
+- [タイムふろしきの研究室](<../../dougu/time-furoshiki/README.md#toi-nakami-wo-kowasazu-shiraberu-wrapped-fault>)
+
 ## いちばん進んだ仕組み
 
 ### 蒸しパンを切らずに中の泡を測る
@@ -51,6 +71,14 @@ Yuらは2023年、蒸しパンを丸ごと撮って中の泡を見ました。�
 卓上のX線CTで、中国の蒸しパンの中の泡を立体にしました。画像を作る立体の点（ボクセル）は一辺0.16 mmです。
 
 - [論文の方法2.4節・図4](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10648753/>)
+
+### 基板を開かず、接続の不良を見つける
+
+2023年 · 神奈川県立産業技術総合研究所
+
+電子部品と基板のつなぎ目を、斜めからX線を当てるCTで調べました。はんだの割れなどを見つけ、奥行きも含めて位置を示しました。
+
+- [検査事例の図4](<https://www.kistec.jp/connect/sup_case/ac_mme0013/>)
 
 ## データと物差し
 
@@ -74,3 +102,4 @@ Yuらは2023年、蒸しパンを丸ごと撮って中の泡を見ました。�
 ## この研究が効く道具と機能
 
 - [バイバイン](<../../dougu/baibain/README.md>)／元のまんじゅうの中を読む　組み立て直すために、元のまんじゅうの形と成分の地図を作ります。
+- [タイムふろしき](<../../dougu/time-furoshiki/README.md>)／包んだ物の、今の様子をつかむ　物をこわさずに中を調べ、戻す必要がある場所を見つけます。

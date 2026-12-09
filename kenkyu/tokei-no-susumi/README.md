@@ -49,6 +49,7 @@
 - 越えたと言える線　通信の記録、別の観測者の時刻、時計の同期誤差を使って判定する案を用意します。時刻の付け間違いと、本当に順番が逆の例を、例題で区別できれば出来たと言えます。
 - 向いている人　物理を調べる人
 
+- [人生やりなおし機の研究室](<../../dougu/jinsei-yarinaoshi-ki/README.md#toi-jiku-no-chikamichi-arrival-before-departure>)
 - [タイムマシンの研究室](<../../dougu/time-machine/README.md#toi-jiku-no-chikamichi-arrival-before-departure>)
 - 関連する研究　[遠くへの近道を調べる](<../../kenkyu/jiku-no-chikamichi/README.md>)、[離れた時計をそろえて通過を測る](<../../kenkyu/hanareta-tokei-wo-soroeru/README.md>)
 
@@ -118,6 +119,4 @@
 
 ## この研究が効く道具と機能
 
-- [人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)／本当に昔の体と時代へ戻れる　人生やりなおし機で昔の体や時代に戻ることを考えるとき、実験で実際に何が測れたかを確かめます。この研究で測るのは、時計が刻んだ時間の差です。
-- [タイムふろしき](<../../dougu/time-furoshiki/README.md>)／包んだ物だけ時間を逆にできる　タイムふろしきで包んだ物の時刻を逆にできるかを考える手がかりにします。この研究で測るのは、時計が進む速さにどんな差が出たかです。時刻を逆にすることとは区別します。
 - [タイムマシン](<../../dougu/time-machine/README.md>)／自分の時間をゆっくりにして、未来へ速く進む　動く時計にどれだけ時間の差が出たかを測り、乗った人だけ短い時間で未来へ行くための手がかりにします。

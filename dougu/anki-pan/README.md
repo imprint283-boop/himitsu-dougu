@@ -189,7 +189,7 @@
 
 この部品の研究の頁　[ねらった記憶を作る](<../../kenkyu/kioku-wo-kakikomu/README.md>)、[言葉の意味と脳の合図](<../../kenkyu/kotoba-no-imi-to-nou/README.md>)
 
-同じ研究がつながる道具：[ほんやくコンニャク](<../../dougu/honyaku-konnyaku/README.md>)（食べるだけで、頭の中で分かる）
+同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（届いた記憶と力を、その年齢の本人の脳で使えるようにする）、[ほんやくコンニャク](<../../dougu/honyaku-konnyaku/README.md>)（食べるだけで、頭の中で分かる）、[もしもボックス](<../../dougu/moshimo-box/README.md>)（場面の人が新しい決まりで当たり前に動き、使った本人は違いに気づける）
 
 ## 4 テストで答えを思い出す
 
@@ -290,8 +290,6 @@
 - 結果を残す場所　[GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/12>)
 
 この部品の研究の頁　[思い出す練習をする](<../../kenkyu/omoidasu-renshu/README.md>)、[次に復習する日を決める](<../../kenkyu/fukushu-no-hi/README.md>)、[覚えた事が残る条件を調べる](<../../kenkyu/kioku-no-tegakari/README.md>)
-
-同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（次の本番で別の行動ができる）
 
 ## 試した結果の残し方
 

@@ -93,8 +93,6 @@
 
 この部品の研究の頁　[時間の進み方のちがいを測る](<../../kenkyu/tokei-no-susumi/README.md>)
 
-同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（本当に昔の体と時代へ戻れる）、[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（包んだ物だけ時間を逆にできる）
-
 ## 2 乗る人の体を、速さの急な変化から守る
 
 **とちゅう**
@@ -189,7 +187,7 @@
 
 この部品の研究の頁　[遠くへの近道を調べる](<../../kenkyu/jiku-no-chikamichi/README.md>)、[離れた時計をそろえて通過を測る](<../../kenkyu/hanareta-tokei-wo-soroeru/README.md>)
 
-同じ研究がつながる道具：[どこでもドア](<../../dougu/dokodemo-door/README.md>)（ここと向こうをつなぐ）
+同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（読み取った記憶と力を、選んだ年齢の本人へ届ける）、[どこでもドア](<../../dougu/dokodemo-door/README.md>)（ここと向こうをつなぐ）
 
 ## 4 過去で動いても、帰る今と食いちがわない
 
@@ -228,6 +226,8 @@
 - 結果を残す場所　[GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/106>)
 
 この部品の研究の頁　[時間の輪で、話が食いちがわないかを調べる](<../../kenkyu/toki-no-wa-no-mujun/README.md>)
+
+同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（やり直した自分の行動が、次のできごとに残る）
 
 ## 試した結果の残し方
 

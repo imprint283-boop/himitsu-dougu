@@ -177,8 +177,6 @@
 
 この部品の研究の頁　[写真から、立体の景色を作る](<../../kenkyu/keshiki-wo-rittai-ni/README.md>)、[離れた人と話す](<../../kenkyu/hanareta-hito-to-hanasu/README.md>)
 
-同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（小さい頃と似た目線で見られる）、[もしもボックス](<../../dougu/moshimo-box/README.md>)（願いを言葉にして伝えられる／できた世界を歩いて見られる）
-
 ## 3 ここと向こうをつなぐ
 
 **まだ・一番の壁**
@@ -236,7 +234,7 @@
 
 この部品の研究の頁　[遠くへの近道を調べる](<../../kenkyu/jiku-no-chikamichi/README.md>)
 
-同じ研究がつながる道具：[タイムマシン](<../../dougu/time-machine/README.md>)（出発より前の時に着く）
+同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（読み取った記憶と力を、選んだ年齢の本人へ届ける）、[タイムマシン](<../../dougu/time-machine/README.md>)（出発より前の時に着く）
 
 ## 4 人や物が通る
 

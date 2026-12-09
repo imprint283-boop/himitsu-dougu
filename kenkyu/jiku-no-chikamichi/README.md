@@ -58,6 +58,7 @@
 - 越えたと言える線　通信の記録、別の観測者の時刻、時計の同期誤差を使って判定する案を用意します。時刻の付け間違いと、本当に順番が逆の例を、例題で区別できれば出来たと言えます。
 - 向いている人　物理を調べる人
 
+- [人生やりなおし機の研究室](<../../dougu/jinsei-yarinaoshi-ki/README.md#toi-jiku-no-chikamichi-arrival-before-departure>)
 - [タイムマシンの研究室](<../../dougu/time-machine/README.md#toi-jiku-no-chikamichi-arrival-before-departure>)
 - 関連する研究　[時間の進み方のちがいを測る](<../../kenkyu/tokei-no-susumi/README.md>)、[離れた時計をそろえて通過を測る](<../../kenkyu/hanareta-tokei-wo-soroeru/README.md>)
 
@@ -154,5 +155,6 @@
 
 ## この研究が効く道具と機能
 
+- [人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)／読み取った記憶と力を、選んだ年齢の本人へ届ける　過去へ届く道の理論を調べます。物や情報が送るより前の時刻に届いた実験は、調べた範囲で見つかっていません。
 - [どこでもドア](<../../dougu/dokodemo-door/README.md>)／ここと向こうをつなぐ　遠い場所をつなぐ道を、何で開いたまま保てるかを計算します。計算機の模型を動かすことと、実際に道を開くことは別です。
 - [タイムマシン](<../../dougu/time-machine/README.md>)／出発より前の時に着く　出発より前につながる近道の前提と、道を開いたまま保つ条件を理論で調べます。

@@ -344,7 +344,7 @@
 
 この部品の研究の頁　[言葉の意味と脳の合図](<../../kenkyu/kotoba-no-imi-to-nou/README.md>)、[ねらった記憶を作る](<../../kenkyu/kioku-wo-kakikomu/README.md>)
 
-同じ研究がつながる道具：[アンキパン](<../../dougu/anki-pan/README.md>)（頭の中に記憶を書き込む）
+同じ研究がつながる道具：[アンキパン](<../../dougu/anki-pan/README.md>)（頭の中に記憶を書き込む）、[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（届いた記憶と力を、その年齢の本人の脳で使えるようにする）、[もしもボックス](<../../dougu/moshimo-box/README.md>)（場面の人が新しい決まりで当たり前に動き、使った本人は違いに気づける）
 
 ## 試した結果の残し方
 

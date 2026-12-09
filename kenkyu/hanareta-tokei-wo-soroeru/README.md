@@ -40,6 +40,7 @@ White Rabbit は5 kmの光ファイバーで時計のずれを1ナノ秒未満�
 - 越えたと言える線　通信の記録、別の観測者の時刻、時計の同期誤差を使って判定する案を用意します。時刻の付け間違いと、本当に順番が逆の例を、例題で区別できれば出来たと言えます。
 - 向いている人　物理を調べる人
 
+- [人生やりなおし機の研究室](<../../dougu/jinsei-yarinaoshi-ki/README.md#toi-jiku-no-chikamichi-arrival-before-departure>)
 - [タイムマシンの研究室](<../../dougu/time-machine/README.md#toi-jiku-no-chikamichi-arrival-before-departure>)
 - 関連する研究　[遠くへの近道を調べる](<../../kenkyu/jiku-no-chikamichi/README.md>)、[時間の進み方のちがいを測る](<../../kenkyu/tokei-no-susumi/README.md>)
 

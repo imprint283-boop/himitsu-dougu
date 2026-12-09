@@ -13,6 +13,15 @@
 
 [GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/80>)
 
+### [一言の願いだけで、町の決まりを毎回同じ形に変えられる？](<#toi-negai-wo-kimari-ni-one-sentence-wish>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　一言の願いを3つ書き、どこまで、だれに、いつから当てはまるかを書かなかった所に印を付けてください。
+- **コードや装置を動かして試す**　小さな町の模型を一つ選び、同じ願いでAIに変更を5回作らせて、模型で動かします。対象や時期が違った願いと原因を記録してください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/112>)
+
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E8%81%9E%E3%81%8D%E8%BF%94%E3%81%97%E3%81%A6%E5%80%99%E8%A3%9C%E3%82%92%E4%B8%80%E3%81%A4%E3%81%AB%E7%B5%9E%E3%82%8B%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E8%81%9E%E3%81%8D%E8%BF%94%E3%81%97%E3%81%A6%E5%80%99%E8%A3%9C%E3%82%92%E4%B8%80%E3%81%A4%E3%81%AB%E7%B5%9E%E3%82%8B%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E8%81%9E%E3%81%8D%E8%BF%94%E3%81%97%E3%81%A6%E5%80%99%E8%A3%9C%E3%82%92%E4%B8%80%E3%81%A4%E3%81%AB%E7%B5%9E%E3%82%8B%E3%80%8F%0A%0A>)
 - [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/kikikaeshite-erabu/>)
@@ -54,6 +63,18 @@
 
 - [会いたいヒト回転寿司の研究室](<../../dougu/aitai-hito-kaiten-zushi/README.md#toi-kikikaeshite-erabu-one-clarification>)
 
+<a name="toi-negai-wo-kimari-ni-one-sentence-wish"></a>
+
+### 一言の願いだけで、町の決まりを毎回同じ形に変えられる？
+
+Fachadaらは、くわしい説明書から小さな模型を再現しました。ここでは説明書の代わりに、一言の願いだけで、町の模型で動かせる変更を作ります。
+
+- 越えたと言える線　一言の願いを10個用意し（例：「お金のいらない世界」）、それぞれを同じAIに独立に5回入れます。町の模型と入力する文は、毎回同じ設定にします。変更の対象・範囲・始まる時・決まりを比べます。10個のすべてで、5回とも同じ変更になり、模型が止まらず動けば前進です。違う変更が出たら、一言に書かれていない何を別々に補ったかを記録します。
+- 向いている人　模型のコードを書ける人、AIで文章から決まりを作る人
+
+- [もしもボックスの研究室](<../../dougu/moshimo-box/README.md#toi-negai-wo-kimari-ni-one-sentence-wish>)
+- 関連する研究　[ことばの願いを、模型の決まりに直す](<../../kenkyu/negai-wo-kimari-ni/README.md>)
+
 ## いちばん進んだ仕組み
 
 ### 不確かな手順になったときだけ助けを求める KnowNo
@@ -91,3 +112,4 @@
 ## この研究が効く道具と機能
 
 - [会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)／人を見分けるために聞き返せる？　同じ手がかりに何人も当てはまった時、候補どうしを見分ける質問を選びます。
+- [もしもボックス](<../../dougu/moshimo-box/README.md>)／話した「もしも」を、一つの決まりに直す　聞き返して候補を絞る手がかりです。何を変えるかが一言から決まらない時に役立ちます。
