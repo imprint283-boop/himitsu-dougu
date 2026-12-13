@@ -136,6 +136,8 @@
 
 この部品の研究の頁　[場所を見分ける](<../../kenkyu/basho-wo-miwakeru/README.md>)、[倉庫の箱を、手元まで運ぶ](<../../kenkyu/hako-wo-hakobu/README.md>)
 
+同じ研究がつながる道具：[どこでもドア](<../../dougu/dokodemo-door/README.md>)（行き先を決める／向こうの様子を見る）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（その一つが、今どこにあるかを知る）
+
 ## 2 口より大きな物を通す
 
 **とちゅう**
@@ -195,6 +197,8 @@
 - 結果を残す場所　[GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/61>)
 
 この部品の研究の頁　[折りたたんで小さくする](<../../kenkyu/oritatande-chiisaku/README.md>)、[すき間なく、たくさんしまう](<../../kenkyu/sukima-wo-herasu/README.md>)
+
+同じ研究がつながる道具：[スモールライト](<../../dougu/small-light/README.md>)（小さい間の変化を保って、元に戻る）
 
 ## 3 中を、外より広くする
 

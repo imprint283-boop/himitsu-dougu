@@ -82,7 +82,9 @@
 - 関連する研究　[地図で行き先の位置を決める](<../../kenkyu/basho-wo-erabu/README.md>)
 - 結果を残す場所　[GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/14>)
 
-この部品の研究の頁　[地図で行き先の位置を決める](<../../kenkyu/basho-wo-erabu/README.md>)
+この部品の研究の頁　[地図で行き先の位置を決める](<../../kenkyu/basho-wo-erabu/README.md>)、[場所を見分ける](<../../kenkyu/basho-wo-miwakeru/README.md>)
+
+同じ研究がつながる道具：[四次元ポケット](<../../dougu/yojigen-pocket/README.md>)（ほしい物を選んで出す）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（その一つが、今どこにあるかを知る）
 
 ## 2 向こうの様子を見る
 
@@ -108,7 +110,7 @@
 
   別の角度からの見え方を作れますが、撮影後に動いた人や物までは映せません。
 
-  [論文の要約](<https://arxiv.org/abs/2308.04079>)、[動画・コード・撮影データ](<https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/>)
+  [論文本文・1080pでの描画](<https://arxiv.org/html/2308.04079#S1>)、[動画・コード・撮影データ](<https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/>)
 
 ### 技術の壁
 
@@ -175,7 +177,9 @@
 - 関連する研究　[写真から、立体の景色を作る](<../../kenkyu/keshiki-wo-rittai-ni/README.md>)
 - 結果を残す場所　[GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/18>)
 
-この部品の研究の頁　[写真から、立体の景色を作る](<../../kenkyu/keshiki-wo-rittai-ni/README.md>)、[離れた人と話す](<../../kenkyu/hanareta-hito-to-hanasu/README.md>)
+この部品の研究の頁　[写真から、立体の景色を作る](<../../kenkyu/keshiki-wo-rittai-ni/README.md>)、[離れた人と話す](<../../kenkyu/hanareta-hito-to-hanasu/README.md>)、[場所を見分ける](<../../kenkyu/basho-wo-miwakeru/README.md>)、[出口の通れる幅を測る](<../../kenkyu/deguchi-no-haba-wo-hakaru/README.md>)
+
+同じ研究がつながる道具：[四次元ポケット](<../../dougu/yojigen-pocket/README.md>)（ほしい物を選んで出す）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（その一つが、今どこにあるかを知る）
 
 ## 3 ここと向こうをつなぐ
 
@@ -234,7 +238,7 @@
 
 この部品の研究の頁　[遠くへの近道を調べる](<../../kenkyu/jiku-no-chikamichi/README.md>)
 
-同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（読み取った記憶と力を、選んだ年齢の本人へ届ける）、[タイムマシン](<../../dougu/time-machine/README.md>)（出発より前の時に着く）
+同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（読み取った記憶と力を、選んだ年齢の本人へ届ける）、[タイムマシン](<../../dougu/time-machine/README.md>)（出発より前の時に着く）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（袋の口を、その物のすぐそばへつなぐ）
 
 ## 4 人や物が通る
 

@@ -117,7 +117,7 @@
 
   空白の並びを使って光を制御しました。今ある時計を縮める工法とは、出発点が違います。
 
-  [Yangら、模様を付けたゲルの収縮（2026年、本文・図1、補足図2）](<https://www.nature.com/articles/s41566-026-01896-1.pdf#page=6>)、[MIT、ゲルの空白ごと縮める研究（2026年、研究紹介）](<https://news.mit.edu/2026/powerful-shrinking-technique-could-enable-devices-compute-light-0512>)
+  [Yangら、模様を付けたゲルの収縮（2026年、著者公開の論文本文・図1と収縮率）](<https://synthneuro.org/wp-content/uploads/2026/08/2606yangFULL.pdf#page=3>)、[MIT、ゲルの空白ごと縮める研究（2026年、研究紹介）](<https://news.mit.edu/2026/powerful-shrinking-technique-could-enable-devices-compute-light-0512>)
 
 ### まだ分からない
 
@@ -163,7 +163,7 @@
 - 関連する研究　[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
 - 結果を残す場所　[GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/35>)
 
-この部品の研究の頁　[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
+この部品の研究の頁　[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)、[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)
 
 ## 3 小さい間も、本人や道具が働く
 
@@ -223,7 +223,7 @@
 - 関連する研究　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)
 - 結果を残す場所　[GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/37>)
 
-この部品の研究の頁　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)
+この部品の研究の頁　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)、[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)
 
 同じ研究がつながる道具：[ビッグライト](<../../dougu/biggu-raito/README.md>)（大きい間も、本人や物が働ける）
 
@@ -283,7 +283,9 @@
 - 関連する研究　[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
 - 結果を残す場所　[GitHub の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues/36>)
 
-この部品の研究の頁　[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
+この部品の研究の頁　[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)、[折りたたんで小さくする](<../../kenkyu/oritatande-chiisaku/README.md>)
+
+同じ研究がつながる道具：[四次元ポケット](<../../dougu/yojigen-pocket/README.md>)（口より大きな物を通す）
 
 ## 試した結果の残し方
 

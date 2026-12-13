@@ -31,6 +31,15 @@
 
 [GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/62>)
 
+### [タグの無い持ち物の「今どこ？」に、部屋の録画から答えられる？](<#toi-basho-wo-miwakeru-untagged-belongings>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　部屋の写真を見て、録画にも映りにくそうな置き場所に印を付けてみてください。
+- **コードや装置を動かして試す**　持ち物20個を置いた部屋を録画し、名前から答えた場所を同時刻のタグの答えと実際の位置に照らしてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/117>)
+
 ### [入口を使えるか、見るだけで分かるか](<#toi-deguchi-no-haba-wo-hakaru-entrance-screen>)
 
 #### あなたなら何を試せるか
@@ -110,6 +119,17 @@
 
 - [四次元ポケットの研究室](<../../dougu/yojigen-pocket/README.md#toi-basho-wo-miwakeru-single-pick>)
 
+<a name="toi-basho-wo-miwakeru-untagged-belongings"></a>
+
+### タグの無い持ち物の「今どこ？」に、部屋の録画から答えられる？
+
+目印を使わずに居場所を当て、手を出す側まで分かるかを確かめます。
+
+- 越えたと言える線　図鑑の試験案です。家の中の20個を、録画から品名で探す方式と、同じ品にタグを付けて探す方式で比べます。録画から探す時はタグも位置情報も見せません。両方式で、探す時刻の現物の位置と答えを同じ部屋の座標で照らします。差が30 cm以内だった割合を並べます。30 cmは図鑑で決めた試験の値です。棚板などをはさんで、手が届く側を答えたかも別に記録します。物を移した後にも測り、前にあった場所を答えた回を数えます。ここで得るのは、二つの方式を同じ条件で測った結果です。
+- 向いている人　映像から物を見分ける技術を使い、室内で位置を測れる人。
+
+- [とりよせバッグの研究室](<../../dougu/toriyose-baggu/README.md#toi-basho-wo-miwakeru-untagged-belongings>)
+
 <a name="toi-deguchi-no-haba-wo-hakaru-entrance-screen"></a>
 
 ### 入口を使えるか、見るだけで分かるか
@@ -173,6 +193,7 @@
 棚から取る品物を、見た目と力を手がかりに選ぶ仕組みがあります。Amazon の Vulcan（2025年発表）は、カメラと吸着（吸い付ける方法）、力のセンサー（力を測る部品）を使います。Amazon が公表した約75%は、入出庫（倉庫への出し入れ）ができる品物の種類の割合です。注文ごとの成功率や取り違え率は、この割合とは別です。
 
 - [メーカーの発表と仕組み](<https://www.aboutamazon.com/news/operations/amazon-vulcan-robot-pick-stow-touch>)
+- [取り出し手順の技術解説](<https://www.amazon.science/blog/how-amazons-vulcan-robots-use-touch-to-plan-and-execute-motions>)
 
 ### 探す人を現物へ案内する
 
@@ -182,6 +203,7 @@
 
 - [製品発表と条件](<https://www.apple.com/jp/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/>)
 - [製品ページ・注記](<https://www.apple.com/jp/airtag/>)
+- [Apple サポート「探す」で持ち物を探す](<https://support.apple.com/ja-jp/guide/iphone/ipha779f0c10/27/ios/27>)
 
 ### 札とカメラでかくれた品を取る腕（RFusion）
 
@@ -213,3 +235,6 @@
 ## この研究が効く道具と機能
 
 - [四次元ポケット](<../../dougu/yojigen-pocket/README.md>)／ほしい物を選んで出す　電波で読める札やカメラで、同じ棚にある物を見分けます。探し当てた品の位置を、物を取る腕に渡します。
+- [どこでもドア](<../../dougu/dokodemo-door/README.md>)／行き先を決める　地図や写真を見て、同じ名前の場所から行きたい入口を選びます。
+- [どこでもドア](<../../dougu/dokodemo-door/README.md>)／向こうの様子を見る　ドアに映る景色を見て、行きたい場所や入口を見分けます。
+- [とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)／その一つが、今どこにあるかを知る　選んだ品の今の位置と、手が届く側を突き止めて、袋の口をつなぐ部品に渡します。

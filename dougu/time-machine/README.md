@@ -151,6 +151,8 @@
 
 この部品の研究の頁　[急に速さが変わる時に、体を守る](<../../kenkyu/kasoku-kara-karada-wo-mamoru/README.md>)
 
+同じ研究がつながる道具：[会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)（遠くにいる人を連れてくる）
+
 ## 3 出発より前の時に着く
 
 **まだ・一番の壁**
@@ -187,7 +189,7 @@
 
 この部品の研究の頁　[遠くへの近道を調べる](<../../kenkyu/jiku-no-chikamichi/README.md>)、[離れた時計をそろえて通過を測る](<../../kenkyu/hanareta-tokei-wo-soroeru/README.md>)
 
-同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（読み取った記憶と力を、選んだ年齢の本人へ届ける）、[どこでもドア](<../../dougu/dokodemo-door/README.md>)（ここと向こうをつなぐ）
+同じ研究がつながる道具：[人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)（読み取った記憶と力を、選んだ年齢の本人へ届ける）、[どこでもドア](<../../dougu/dokodemo-door/README.md>)（ここと向こうをつなぐ）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（袋の口を、その物のすぐそばへつなぐ）
 
 ## 4 過去で動いても、帰る今と食いちがわない
 

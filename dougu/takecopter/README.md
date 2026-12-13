@@ -56,7 +56,7 @@
 
   4つの羽と地面に近い所の空気を使い、人の脚の力で浮きました。頭にのる羽と比べ、空気を押す面が大きく違います。
 
-  [協会の判定を伝える開発チームの発表](<https://www.aerovelo.com/mission-log/2015/8/9/aerovelo-officially-awarded-ahs-sikorsky-prize>)、[開発チームによる寸法と設計の説明](<https://www.aerovelo.com/atlas-technical-info/>)、[開発チームが示した機体の最大寸法](<https://www.aerovelo.com/press-releases>)
+  [協会の判定を伝える開発チームの発表](<https://www.aerovelo.com/mission-log/2015/8/9/aerovelo-officially-awarded-ahs-sikorsky-prize>)、[開発チームによる寸法と設計の説明](<https://www.aerovelo.com/atlas-technical-info/>)
 
 - **電気で飛ぶ一人乗りの機体（Jetson ONE）**（2025年・ジェットソン・製品仕様）
 

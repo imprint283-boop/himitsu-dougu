@@ -130,7 +130,7 @@
 
 この部品の研究の頁　[遠くへの近道を調べる](<../../kenkyu/jiku-no-chikamichi/README.md>)
 
-同じ研究がつながる道具：[どこでもドア](<../../dougu/dokodemo-door/README.md>)（ここと向こうをつなぐ）、[タイムマシン](<../../dougu/time-machine/README.md>)（出発より前の時に着く）
+同じ研究がつながる道具：[どこでもドア](<../../dougu/dokodemo-door/README.md>)（ここと向こうをつなぐ）、[タイムマシン](<../../dougu/time-machine/README.md>)（出発より前の時に着く）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（袋の口を、その物のすぐそばへつなぐ）
 
 ## 3 届いた記憶と力を、その年齢の本人の脳で使えるようにする
 

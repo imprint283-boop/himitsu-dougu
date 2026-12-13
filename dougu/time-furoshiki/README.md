@@ -75,7 +75,7 @@ X線CTに割れが写っても、それが故障の原因とは限りません�
 
 この部品の研究の頁　[物の中身を、壊さずに調べる](<../../kenkyu/nakami-wo-kowasazu-shiraberu/README.md>)
 
-同じ研究がつながる道具：[バイバイン](<../../dougu/baibain/README.md>)（元のまんじゅうの中を読む）
+同じ研究がつながる道具：[バイバイン](<../../dougu/baibain/README.md>)（元の物の形と中身を調べる）
 
 ## 2 その物の、前の状態を知る
 

@@ -13,6 +13,15 @@
 
 [GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/56>)
 
+### [手だけ通る小さな近道は、人が通る道より楽になる？](<#toi-jiku-no-chikamichi-hand-sized-opening>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　Morris・Thorneの式(51)を開き、最も狭い所の半径が入る記号に印を付けてみてください。
+- **コードや装置を動かして試す**　同じ式に半径15 cmと1 mを入れ、それぞれの張力をPaで求めて比を出してください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/120>)
+
 ### [人が通れる幅の近道を、何で開いたまま保てる？](<#toi-jiku-no-chikamichi-one-metre-opening>)
 
 #### あなたなら何を試せるか
@@ -62,6 +71,17 @@
 - [タイムマシンの研究室](<../../dougu/time-machine/README.md#toi-jiku-no-chikamichi-arrival-before-departure>)
 - 関連する研究　[時間の進み方のちがいを測る](<../../kenkyu/tokei-no-susumi/README.md>)、[離れた時計をそろえて通過を測る](<../../kenkyu/hanareta-tokei-wo-soroeru/README.md>)
 
+<a name="toi-jiku-no-chikamichi-hand-sized-opening"></a>
+
+### 手だけ通る小さな近道は、人が通る道より楽になる？
+
+袋に手を入れて戻る間、狭い道を保つ条件が、半径でどう変わるか調べます。
+
+- 越えたと言える線　図鑑の計算案です。同じ形のMorris・Thorneが考えた、時間で形が変わらず、どの向きから見ても同じ形（球対称）の模型で、最も狭い所の半径を15 cmと1 mにします。論文404頁の式(51)で最も狭い所の張力をPaで求め、比を確かめます。この式では15 cmの方が約44倍です。さらにエネルギーの総量を比べるなら、何を数えるか、空間の分布、どこからどこまで足し合わせるかを決めます。同じ条件の総量をJどうしで比べられた時に前進です。
+- 向いている人　重力の理論を式で読み、張力やエネルギーの分布を計算できる人。
+
+- [とりよせバッグの研究室](<../../dougu/toriyose-baggu/README.md#toi-jiku-no-chikamichi-hand-sized-opening>)
+
 <a name="toi-jiku-no-chikamichi-one-metre-opening"></a>
 
 ### 人が通れる幅の近道を、何で開いたまま保てる？
@@ -93,7 +113,8 @@
 
 二人は遠い場所を結ぶ近道を、重力の式で調べました。最も狭い所で、道に沿って引く強さは体積あたりのエネルギーを上回ります。半径10 mの例では、引く強さは約5×10⁴⁰ Paです。ふつうの物質ではこの条件を満たせません。
 
-- [論文、式(15)–(16)](<https://pages.jh.edu/rrynasi1/spacetime/eprints/Morris%2BThorne1988WormholesInSpacetime%2BTheirUseForInterstellarTravel.pdf#page=5>)
+- [論文404頁、式(51)・(56)](<https://pages.jh.edu/rrynasi1/spacetime/eprints/Morris%2BThorne1988WormholesInSpacetime%2BTheirUseForInterstellarTravel.pdf#page=10>)
+- [論文399頁、張力の定義と重力の式](<https://pages.jh.edu/rrynasi1/spacetime/eprints/Morris%2BThorne1988WormholesInSpacetime%2BTheirUseForInterstellarTravel.pdf#page=5>)
 
 ### 通れるワームホールの両端の時刻をずらす
 
@@ -158,3 +179,4 @@
 - [人生やりなおし機](<../../dougu/jinsei-yarinaoshi-ki/README.md>)／読み取った記憶と力を、選んだ年齢の本人へ届ける　過去へ届く道の理論を調べます。物や情報が送るより前の時刻に届いた実験は、調べた範囲で見つかっていません。
 - [どこでもドア](<../../dougu/dokodemo-door/README.md>)／ここと向こうをつなぐ　遠い場所をつなぐ道を、何で開いたまま保てるかを計算します。計算機の模型を動かすことと、実際に道を開くことは別です。
 - [タイムマシン](<../../dougu/time-machine/README.md>)／出発より前の時に着く　出発より前につながる近道の前提と、道を開いたまま保つ条件を理論で調べます。
+- [とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)／袋の口を、その物のすぐそばへつなぐ　手と持ち物が行き来できる道を開いておく条件を調べます。半径の違う模型で、最も狭い所の張力を比べます。

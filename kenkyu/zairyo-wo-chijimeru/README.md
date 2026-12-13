@@ -98,7 +98,7 @@
 - 向いている人　機械設計をする人
 
 - [スモールライトの研究室](<../../dougu/small-light/README.md#toi-rittai-no-mokei-miniature-motion>)
-- 関連する研究　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)、[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)、[折りたたんで小さくする](<../../kenkyu/oritatande-chiisaku/README.md>)
+- 関連する研究　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)、[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)
 
 <a name="toi-rittai-no-mokei-minimum-opening"></a>
 
@@ -172,6 +172,7 @@
 
 光の進み方を変える小さな部品を作る研究です。MIT やフジクラなどは2026年に、ImpCarv で光を使ってゲルの内部の材料を取り除き、空白の模様を作りました。各方向で10倍を超える縮小を報告しました。その空白の模様で光の進み方を変えました。手書き数字4種類を光で分類する試験も行いました。
 
+- [Yangら、模様を付けたゲルの収縮（2026年、著者公開の論文本文・図1と収縮率）](<https://synthneuro.org/wp-content/uploads/2026/08/2606yangFULL.pdf#page=3>)
 - [フジクラの解説・測定](<https://www.fujikura.co.jp/en/news/pressrelease/20260513mi.html>)
 - [MIT の解説・光の実験](<https://news.mit.edu/2026/powerful-shrinking-technique-could-enable-devices-compute-light-0512>)
 

@@ -187,7 +187,7 @@
 
 多くの言葉の組み合わせを、同じ仕組みで訳す研究があります。Meta は Nature の2024年の論文で、200の言葉を訳せる仕組みを発表しました。どの言葉からどの言葉へ訳すか、約4万通りの向きに1つの仕組みで対応します。訳の出来を比べる物差し FLORES-200 も公開しています。
 
-- [Nature 論文本文](<https://www.nature.com/articles/s41586-024-07335-x.pdf#page=1>)
+- [Nature 論文本文・翻訳の比較](<https://www.kheafield.com/papers/facebook/nllb_nature.pdf#page=3>)
 - [配っている場所](<https://github.com/facebookresearch/fairseq/tree/nllb>)
 
 ### Seamless
@@ -198,6 +198,15 @@
 
 - [Nature 論文本文](<https://www.nature.com/articles/s41586-024-08359-z.pdf#page=1>)
 - [配っている場所](<https://github.com/facebookresearch/seamless_communication>)
+
+### 話の途中から声で訳す研究（SeamlessStreaming）
+
+2023年 · Metaのシームレス研究チーム
+
+元の声が続いている間に訳を出す研究です。読み上げの音声で、元の声が終わってから訳の声が終わるまでの時間を測りました。
+
+- [論文・5.2.3節と表30](<https://arxiv.org/html/2312.05187#S5.SS2.SSS3>)
+- [公開コードと音声の例](<https://github.com/facebookresearch/seamless_communication>)
 
 ### アッカド語を英語へ
 

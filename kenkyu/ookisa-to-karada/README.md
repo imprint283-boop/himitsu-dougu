@@ -4,6 +4,15 @@
 
 ## この研究に関わる問い
 
+### [笹船は、葉の厚みか形をどれだけ変えれば二人分を載せられる？](<#toi-hune-no-katachi-leaf-boat-load>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　葉の舟の図に、水が入る縁と片寄った荷重を受ける折り目を描き足してみてください。
+- **コードや装置を動かして試す**　元の形を広げた舟と底または折り目だけを変えた舟に同じ重りを載せ、片側へ寄せたときの裂け・浸水・浮き方を比べてみてください。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/73>)
+
 ### [大きい体の模型を、同じ温かさに保つには何を変える？](<#toi-ookisa-to-karada-warm-large-model>)
 
 #### あなたなら何を試せるか
@@ -49,6 +58,17 @@
 
 ## 問いの測り方と条件
 
+<a name="toi-hune-no-katachi-leaf-boat-load"></a>
+
+### 笹船は、葉の厚みか形をどれだけ変えれば二人分を載せられる？
+
+葉の厚みと船底の形を別々に変えると、折り目の強さと船の傾きにどちらが効くかを調べられます。
+
+- 越えたと言える線　元の形をそのまま広げた船とくらべ、折り目の厚みか船底の形を一つずつ変えます。二人分の重りを載せ、片側に一人分を寄せても、裂けず、ふちから水が入らず、浮いたままなら前進です。
+- 向いている人　薄い材料の強さを調べる人、小さな船の形を設計する人
+
+- [ビッグライトの研究室](<../../dougu/biggu-raito/README.md#toi-hune-no-katachi-leaf-boat-load>)
+
 <a name="toi-ookisa-to-karada-warm-large-model"></a>
 
 ### 大きい体の模型を、同じ温かさに保つには何を変える？
@@ -81,7 +101,7 @@
 - 向いている人　機械設計をする人
 
 - [スモールライトの研究室](<../../dougu/small-light/README.md#toi-rittai-no-mokei-miniature-motion>)
-- 関連する研究　[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)、[折りたたんで小さくする](<../../kenkyu/oritatande-chiisaku/README.md>)、[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
+- 関連する研究　[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)、[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
 
 ## いちばん進んだ仕組み
 
@@ -129,4 +149,4 @@
 ## この研究が効く道具と機能
 
 - [スモールライト](<../../dougu/small-light/README.md>)／小さい間も、本人や道具が働く　体が小さい間に、熱を作る量と逃がす量をどう釣り合わせるかを考えます。
-- [ビッグライト](<../../dougu/biggu-raito/README.md>)／大きい間も、本人や物が働ける　大きい体で熱を逃がし、血を送り、骨で体と動きを支える条件を考えます。
+- [ビッグライト](<../../dougu/biggu-raito/README.md>)／大きい間も、本人や物が働ける　大きい体で熱を逃がし、血を送り、骨で体と動きを支える条件を考えます。 笹船も、大きくして重りを支えられるか調べます。

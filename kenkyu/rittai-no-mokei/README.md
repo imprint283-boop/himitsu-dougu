@@ -79,7 +79,7 @@
 - 向いている人　機械設計をする人
 
 - [スモールライトの研究室](<../../dougu/small-light/README.md#toi-rittai-no-mokei-miniature-motion>)
-- 関連する研究　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)、[折りたたんで小さくする](<../../kenkyu/oritatande-chiisaku/README.md>)、[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
+- 関連する研究　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)、[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
 
 <a name="toi-rittai-no-mokei-minimum-opening"></a>
 
@@ -147,3 +147,6 @@
 - 画素が細かくても、模型でどこまで細かい部分が残るかは別に測ります。造形後も開いている穴の最小径（いちばん小さな穴の直径）や、輪郭の誤差は、画素の細かさだけからは分かりません。
 
 ## この研究が効く道具と機能
+
+- [スモールライト](<../../dougu/small-light/README.md>)／その相手だけを、中のつくりごと縮める　小さな模型を作り、中の穴や溝がどこまで残るかを調べます。
+- [スモールライト](<../../dougu/small-light/README.md>)／小さい間も、本人や道具が働く　大きさの違う模型で、小さくても中の部品が動くかを調べます。

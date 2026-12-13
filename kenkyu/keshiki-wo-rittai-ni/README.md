@@ -205,6 +205,7 @@
 
 写真を撮らなかった位置の景色を、写真から作る研究があります。Inria・Université Côte d’Azur・MPI Informatik は2023年に、この方法を発表しました。写真から広がりのある点を学習（写真に合うように点の形や色などを調整）します。評価には実際の景色13件を使いました。参照実装の説明では、1080pで30 fps（毎秒に表示する絵の枚数）以上の描画を報告しています。これは絵を出す速さです。撮影から表示までにかかる時間は、これとは別です。
 
+- [論文本文・1080pでの描画](<https://arxiv.org/html/2308.04079#S1>)
 - [研究と評価](<https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/>)
 - [参照実装とデータ](<https://github.com/graphdeco-inria/gaussian-splatting>)
 

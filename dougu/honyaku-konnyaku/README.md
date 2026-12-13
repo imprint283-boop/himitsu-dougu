@@ -98,6 +98,8 @@
 
 この部品の研究の頁　[声を文字にする](<../../kenkyu/koe-wo-moji-ni/README.md>)、[聞きたい声だけを拾う](<../../kenkyu/kaiwa-no-oto-wo-wakeru/README.md>)
 
+同じ研究がつながる道具：[会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)（声の注文を聞き取る）、[グルメテーブルかけ](<../../dougu/gurume-teeburu-kake/README.md>)（食べたい料理を聞き取って、一つに決める）
+
 ## 2 意味を、別の言葉に置きかえる
 
 **とちゅう**
@@ -110,11 +112,11 @@
 
 - **多くの言葉を文字で訳す研究（NLLB-200）**（2024年・Metaの研究チーム・計算機での実験）
 
-  試験（FLORES-200）で、どの言葉からどの言葉へ訳すかを4万通り以上比べました。人の訳と単語の並びを比べる点数（spBLEU）が、比較先より平均約7.3点上がりました。
+  200の言葉で、どの言葉からどの言葉へ訳すかを4万通り以上試しました。前の一番の方式と比べた試験（101の言葉、約1万通り）では、人の訳と単語の並びがどれだけ合うかの点数（spBLEU）が、平均16.7点から24.0点へ、約7.3点上がりました。
 
   文字の翻訳を広げる手がかりです。会話の冗談や声でのやり取りまで出来た数字ではありません。
 
-  [論文・表3](<https://doi.org/10.1038/s41586-024-07335-x>)、[公開コードと学習済みモデル](<https://github.com/facebookresearch/fairseq/tree/nllb>)
+  [Nature 論文本文・翻訳の比較](<https://www.kheafield.com/papers/facebook/nllb_nature.pdf#page=3>)、[公開コードと学習済みモデル](<https://github.com/facebookresearch/fairseq/tree/nllb>)
 
 - **決まった言い回しを、意味で訳す研究**（2023年・リウ・チョードリー・ノイビッグ・計算機での実験）
 

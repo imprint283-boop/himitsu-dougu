@@ -31,15 +31,6 @@
 
 [GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/98>)
 
-### [小さなまま、元と同じ動きをする？](<#toi-rittai-no-mokei-miniature-motion>)
-
-#### あなたなら何を試せるか
-
-- **資料を読んで試す**　可動部が一つの模型を選び、元の模型と縮めた模型の動きの端をどこで読むか図にしてみてください。
-- **コードや装置を動かして試す**　非電動の模型で元の大きさと小さい大きさの可動範囲と100回の作動結果を並べてみてください。
-
-[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/37>)
-
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%82%93%E3%81%A7%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%99%E3%82%8B%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%82%93%E3%81%A7%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%99%E3%82%8B%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%82%93%E3%81%A7%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%99%E3%82%8B%E3%80%8F%0A%0A>)
 - [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/oritatande-chiisaku/>)
@@ -92,18 +83,6 @@
 - 向いている人　折りたたみ家具や、開く機械を作る人
 
 - [四次元ポケットの研究室](<../../dougu/yojigen-pocket/README.md#toi-oritatande-chiisaku-folding-workbench>)
-
-<a name="toi-rittai-no-mokei-miniature-motion"></a>
-
-### 小さなまま、元と同じ動きをする？
-
-見た目を保てる縮尺と、機能を保てる縮尺を分けて確かめます。
-
-- 越えたと言える線　動く部品が1つある非電動の模型を使います。縮めた後、可動範囲（部品が動ける範囲）と100回の作動結果を、元の物の記録と並べて残します。
-- 向いている人　機械設計をする人
-
-- [スモールライトの研究室](<../../dougu/small-light/README.md#toi-rittai-no-mokei-miniature-motion>)
-- 関連する研究　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)、[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)、[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)
 
 ## いちばん進んだ仕組み
 
@@ -158,3 +137,4 @@
 ## この研究が効く道具と機能
 
 - [四次元ポケット](<../../dougu/yojigen-pocket/README.md>)／口より大きな物を通す　せまい口を通れる太さまで、板をつないだ台をたたみます。口の向こうで広げ、荷物を支えられる形に戻します。
+- [スモールライト](<../../dougu/small-light/README.md>)／小さい間の変化を保って、元に戻る　何度もたたんで広げ、元の形に戻るかを調べます。

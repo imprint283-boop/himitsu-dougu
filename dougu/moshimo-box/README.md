@@ -77,7 +77,7 @@ Fachadaらは、くわしい説明書から小さな模型を再現しました�
 
 この部品の研究の頁　[ことばの願いを、模型の決まりに直す](<../../kenkyu/negai-wo-kimari-ni/README.md>)、[聞き返して候補を一つに絞る](<../../kenkyu/kikikaeshite-erabu/README.md>)
 
-同じ研究がつながる道具：[会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)（人を見分けるために聞き返せる？）
+同じ研究がつながる道具：[会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)（会いたい人を一人に決めて、居場所を知る）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（取りたい物を、どの一つかに決める）、[グルメテーブルかけ](<../../dougu/gurume-teeburu-kake/README.md>)（食べたい料理を聞き取って、一つに決める）
 
 ## 2 決まりを変えた世界がどうなるかを、先までつながるように決める
 
@@ -217,7 +217,7 @@ Feinらの2019年の分子の実験を土台に、重くしたときの波の重
 
 この部品の研究の頁　[重ね合わせが、どこまで大きな物で続くかを測る](<../../kenkyu/kasaneawase-wo-ookiku/README.md>)、[起きた事を、逆向きにたどる](<../../kenkyu/butsuri-no-jotai-wo-modosu/README.md>)
 
-同じ研究がつながる道具：[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（その物を、前の状態に実際に戻す）
+同じ研究がつながる道具：[通りぬけフープ](<../../dougu/toorinuke-fuupu/README.md>)（人と持ち物を、形も働きも保って、向こうへ出す）、[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（その物を、前の状態に実際に戻す）
 
 ## 4 場面の人が新しい決まりで当たり前に動き、使った本人は違いに気づける
 
