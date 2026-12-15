@@ -63,7 +63,7 @@
 
 この部品の研究の頁　[声を文字にする](<../../kenkyu/koe-wo-moji-ni/README.md>)
 
-同じ研究がつながる道具：[ほんやくコンニャク](<../../dougu/honyaku-konnyaku/README.md>)（相手の声を聞き取る）、[グルメテーブルかけ](<../../dougu/gurume-teeburu-kake/README.md>)（食べたい料理を聞き取って、一つに決める）
+同じ研究がつながる道具：[ほんやくコンニャク](<../../dougu/honyaku-konnyaku/README.md>)（相手の声を聞き取る）、[グルメテーブルかけ](<../../dougu/gurume-teeburu-kake/README.md>)（食べたい料理を聞き取って、一つに決める）、[あつまれホイッスル](<../../dougu/atsumare-hoissuru/README.md>)（言ったことを、次のひと吹きに結び付ける）
 
 ## 2 会いたい人を一人に決めて、居場所を知る
 

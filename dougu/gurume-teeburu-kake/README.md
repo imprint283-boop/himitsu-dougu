@@ -51,7 +51,7 @@
 
 この部品の研究の頁　[声を文字にする](<../../kenkyu/koe-wo-moji-ni/README.md>)、[聞き返して候補を一つに絞る](<../../kenkyu/kikikaeshite-erabu/README.md>)
 
-同じ研究がつながる道具：[ほんやくコンニャク](<../../dougu/honyaku-konnyaku/README.md>)（相手の声を聞き取る）、[会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)（声の注文を聞き取る／会いたい人を一人に決めて、居場所を知る）、[もしもボックス](<../../dougu/moshimo-box/README.md>)（話した「もしも」を、一つの決まりに直す）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（取りたい物を、どの一つかに決める）
+同じ研究がつながる道具：[ほんやくコンニャク](<../../dougu/honyaku-konnyaku/README.md>)（相手の声を聞き取る）、[会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)（声の注文を聞き取る／会いたい人を一人に決めて、居場所を知る）、[あつまれホイッスル](<../../dougu/atsumare-hoissuru/README.md>)（言ったことを、次のひと吹きに結び付ける）、[もしもボックス](<../../dougu/moshimo-box/README.md>)（話した「もしも」を、一つの決まりに直す）、[とりよせバッグ](<../../dougu/toriyose-baggu/README.md>)（取りたい物を、どの一つかに決める）
 
 ## 2 注文された料理の材料を、そろえる
 

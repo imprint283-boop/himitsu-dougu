@@ -98,7 +98,7 @@
 
 この部品の研究の頁　[声を文字にする](<../../kenkyu/koe-wo-moji-ni/README.md>)、[聞きたい声だけを拾う](<../../kenkyu/kaiwa-no-oto-wo-wakeru/README.md>)
 
-同じ研究がつながる道具：[会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)（声の注文を聞き取る）、[グルメテーブルかけ](<../../dougu/gurume-teeburu-kake/README.md>)（食べたい料理を聞き取って、一つに決める）
+同じ研究がつながる道具：[会いたいヒト回転寿司](<../../dougu/aitai-hito-kaiten-zushi/README.md>)（声の注文を聞き取る）、[グルメテーブルかけ](<../../dougu/gurume-teeburu-kake/README.md>)（食べたい料理を聞き取って、一つに決める）、[あつまれホイッスル](<../../dougu/atsumare-hoissuru/README.md>)（言ったことを、次のひと吹きに結び付ける）
 
 ## 2 意味を、別の言葉に置きかえる
 
