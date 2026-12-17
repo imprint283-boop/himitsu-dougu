@@ -13,6 +13,15 @@
 
 [GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/135>)
 
+### [初めての家で、群れが床の材料10個を全部、決めた箱に入れられる？](<#toi-shiranai-basho-de-youji-swarm-into-box>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　円盤の論文の図1で、行き先を指定したか、どこで試験を終えたかを読み取ります。
+- **コードや装置を動かして試す**　画面の中で箱のふちの高さを変え、1台と群れで箱の外に残る数を比べます。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/151>)
+
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E5%A0%B4%E6%89%80%E3%81%A7%E3%80%81%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%8C%E7%94%A8%E4%BA%8B%E3%82%92%E3%81%99%E3%82%8B%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E5%A0%B4%E6%89%80%E3%81%A7%E3%80%81%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%8C%E7%94%A8%E4%BA%8B%E3%82%92%E3%81%99%E3%82%8B%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E5%A0%B4%E6%89%80%E3%81%A7%E3%80%81%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%8C%E7%94%A8%E4%BA%8B%E3%82%92%E3%81%99%E3%82%8B%E3%80%8F%0A%0A>)
 - [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/shiranai-basho-de-youji/>)
@@ -41,6 +50,17 @@
 - 向いている人　小さな移動ロボットや画面の中の模型を動かせる人。
 
 - [コピーロボットの研究室](<../../dougu/kopii-robotto/README.md#toi-shiranai-basho-de-youji-juttai-no-otsukai>)
+
+<a name="toi-shiranai-basho-de-youji-swarm-into-box"></a>
+
+### 初めての家で、群れが床の材料10個を全部、決めた箱に入れられる？
+
+群れで円盤を押した先は実験場の端です。箱のすぐ横に着いても、ふちを越せないかもしれません。
+
+- 越えたと言える線　初めて入る家で、同じ床の配置、同じ箱、同じ制限時間で1台と群れを比べます。試した回数、各回で箱の中に入った個数、人が助けた回数を記録します。助けなしで10個全部が中に入った回を成功とします。
+- 向いている人　複数の移動ロボットの動きを調べる人
+
+- [やりくりアリの研究室](<../../dougu/yarikuri-ari/README.md#toi-shiranai-basho-de-youji-swarm-into-box>)
 
 ## いちばん進んだ仕組み
 
@@ -71,3 +91,4 @@
 ## この研究が効く道具と機能
 
 - [コピーロボット](<../../dougu/kopii-robotto/README.md>)／出かけて用事をする　本人が離れていても、頼んだ用事をコピーが一つずつ終わらせる働きにつながります。
+- [やりくりアリ](<../../dougu/yarikuri-ari/README.md>)／アリが材料を探して箱の中まで運ぶ　初めての場所で、言われた材料を見つけ、決めた箱の中まで運び入れる働きにつながります。

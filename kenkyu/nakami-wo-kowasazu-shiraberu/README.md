@@ -13,6 +13,15 @@
 
 [GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/92>)
 
+### [向きを変えたら、中の物の場所と形を両方当てた件数は増える？](<#toi-nakami-wo-kowasazu-shiraberu-hidden-position>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　ドゥーとシーの表3で、水を吸うビーズの行を横に読み、二つの検査を比べます。
+- **コードや装置を動かして試す**　専門施設の模型画像だけに区画を重ねます。答えを開き、位置違いと形違いを分けます。人や動物では試しません。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/150>)
+
 ### [開けずに、動かない原因を当てられる？](<#toi-nakami-wo-kowasazu-shiraberu-wrapped-fault>)
 
 #### あなたなら何を試せるか
@@ -50,6 +59,17 @@ X線CTで、パンの中の泡や、基板のはんだの割れを、形を残�
 - 向いている人　食品の成分を測る人、断面の画像を調べる人
 
 - [バイバインの研究室](<../../dougu/baibain/README.md#toi-nakami-wo-kowasazu-shiraberu-filling-scans>)
+
+<a name="toi-nakami-wo-kowasazu-shiraberu-hidden-position"></a>
+
+### 向きを変えたら、中の物の場所と形を両方当てた件数は増える？
+
+①で見えない所と空の所を区別できるか調べます。ビーズのある子どもだけの比較では、空の時の誤りが分かりません。
+
+- 越えたと言える線　外見が同じおなかの模型を、内側で4区画に分けます。用意するのは3通りです。異物あり8件（同じ位置で形が違う対を含む）、空4件、どちらの向きでも読めない別の4件。作り手の答えを隠し、同じ未使用の超音波画像で、正面だけの時と、横も加えた時を比べます。区画と形が両方合う件数が8件の中で増え、空は全件「なし」、読めない時は全件「分からない」なら前進です。
+- 向いている人　模型の超音波画像を読む人
+
+- [お医者さんカバンの研究室](<../../dougu/oisha-san-kaban/README.md#toi-nakami-wo-kowasazu-shiraberu-hidden-position>)
 
 <a name="toi-nakami-wo-kowasazu-shiraberu-wrapped-fault"></a>
 
@@ -103,3 +123,4 @@ X線CTに割れが写っても、それが故障の原因とは限りません�
 
 - [バイバイン](<../../dougu/baibain/README.md>)／元の物の形と中身を調べる　元の物をこわさずに中の材料と位置を調べます。食品の中身を調べる試験がその一例です。
 - [タイムふろしき](<../../dougu/time-furoshiki/README.md>)／包んだ物の、今の様子をつかむ　物をこわさずに中を調べ、戻す必要がある場所を見つけます。
+- [お医者さんカバン](<../../dougu/oisha-san-kaban/README.md>)／体の中の手がかりを拾う　医師が超音波で子どもの体内の異物を見つけた例があります。共有するのは中の物の境目や位置を捉え、見えない所を区別する仕事まで。原因を見分けるのは②です。

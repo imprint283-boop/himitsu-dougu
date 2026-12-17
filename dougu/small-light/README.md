@@ -165,6 +165,8 @@
 
 この部品の研究の頁　[材料ごと、小さく縮める](<../../kenkyu/zairyo-wo-chijimeru/README.md>)、[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)
 
+同じ研究がつながる道具：[やりくりアリ](<../../dougu/yarikuri-ari/README.md>)（動く仕掛けまで作って仕上げる）
+
 ## 3 小さい間も、本人や道具が働く
 
 **まだ**
@@ -225,7 +227,7 @@
 
 この部品の研究の頁　[大きさが変わると、体の働きはどう変わるか](<../../kenkyu/ookisa-to-karada/README.md>)、[立体の模型を作る](<../../kenkyu/rittai-no-mokei/README.md>)
 
-同じ研究がつながる道具：[ビッグライト](<../../dougu/biggu-raito/README.md>)（大きい間も、本人や物が働ける）
+同じ研究がつながる道具：[ビッグライト](<../../dougu/biggu-raito/README.md>)（大きい間も、本人や物が働ける）、[やりくりアリ](<../../dougu/yarikuri-ari/README.md>)（動く仕掛けまで作って仕上げる）
 
 ## 4 小さい間の変化を保って、元に戻る
 

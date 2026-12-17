@@ -40,6 +40,15 @@
 
 [GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/32>)
 
+### [入れた材料だけで、人が仕上げずに動いた品は何個？](<#toi-zairyo-kara-shiageru-no-finishing>)
+
+#### あなたなら何を試せるか
+
+- **資料を読んで試す**　モーターの発表で、印刷が終わった時と動かせた時の間の作業を探します。
+- **コードや装置を動かして試す**　製造記録から人が仕上げた回を分け、箱から出たままで動いた回を数え直します。
+
+[GitHub の課題に書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/153>)
+
 - [この研究の課題を見る](<https://github.com/imprint283-boop/himitsu-dougu/issues?q=is%3Aissue+label%3A%22%E6%8A%80%E8%A1%93%3A%E7%AB%8B%E4%BD%93%E3%81%AE%E6%A8%A1%E5%9E%8B%E3%82%92%E4%BD%9C%E3%82%8B%22>)
 - [新しい案を書く](<https://github.com/imprint283-boop/himitsu-dougu/issues/new?title=%E3%80%90%E7%AB%8B%E4%BD%93%E3%81%AE%E6%A8%A1%E5%9E%8B%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%91&body=%E5%9B%B3%E9%91%91%E3%81%AE%E9%A0%81%EF%BC%9A%E7%A0%94%E7%A9%B6%E3%80%8E%E7%AB%8B%E4%BD%93%E3%81%AE%E6%A8%A1%E5%9E%8B%E3%82%92%E4%BD%9C%E3%82%8B%E3%80%8F%0A%0A>)
 - [GitHub の研究の部屋を見る](<https://github.com/imprint283-boop/himitsu-dougu/tree/main/kenkyu/rittai-no-mokei/>)
@@ -103,6 +112,18 @@
 - 向いている人　だれでも
 
 
+<a name="toi-zairyo-kara-shiageru-no-finishing"></a>
+
+### 入れた材料だけで、人が仕上げずに動いた品は何個？
+
+印刷できたモーターにも、あとから磁力を持たせる作業が要りました。形ができた時点で時計を止めると、この手間が消えてしまいます。
+
+- 越えたと言える線　同じ回収材料と同じ働きの品で、人が仕上げる場合と箱に任せる場合を比べます。試した回数、箱の外で人が仕上げた回数、注文通りに働いた回数、注文から使えるまでの時間を記録します。材料を足さず、人の仕上げがゼロで、指定した動きが出た回だけが成功です。
+- 向いている人　製造と動作試験の記録を扱う人
+
+- [やりくりアリの研究室](<../../dougu/yarikuri-ari/README.md#toi-zairyo-kara-shiageru-no-finishing>)
+- 関連する研究　[材料から、動く仕掛けまで作って仕上げる](<../../kenkyu/zairyo-kara-shiageru/README.md>)
+
 ## いちばん進んだ仕組み
 
 ### 造形機の性能を測る共通の試験片
@@ -150,3 +171,4 @@
 
 - [スモールライト](<../../dougu/small-light/README.md>)／その相手だけを、中のつくりごと縮める　小さな模型を作り、中の穴や溝がどこまで残るかを調べます。
 - [スモールライト](<../../dougu/small-light/README.md>)／小さい間も、本人や道具が働く　大きさの違う模型で、小さくても中の部品が動くかを調べます。
+- [やりくりアリ](<../../dougu/yarikuri-ari/README.md>)／動く仕掛けまで作って仕上げる　取り出した材料で、頼まれた形をその場で作れるかを調べます。

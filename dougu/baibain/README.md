@@ -49,7 +49,7 @@
 
 この部品の研究の頁　[物の中身を、壊さずに調べる](<../../kenkyu/nakami-wo-kowasazu-shiraberu/README.md>)
 
-同じ研究がつながる道具：[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（包んだ物の、今の様子をつかむ）
+同じ研究がつながる道具：[タイムふろしき](<../../dougu/time-furoshiki/README.md>)（包んだ物の、今の様子をつかむ）、[お医者さんカバン](<../../dougu/oisha-san-kaban/README.md>)（体の中の手がかりを拾う）
 
 ## 2 材料と作る力をそろえる
 
